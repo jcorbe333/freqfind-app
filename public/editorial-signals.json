@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:44:31.833Z",
+  "generatedAt": "2026-12-06T16:44:52.894Z",
   "items": [
     {
       "artist": "PISS",
@@ -581,24 +581,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Mitski",
-      "album": "The Land Is Inhospitable and So Are We",
-      "artistKey": "mitski",
-      "albumKey": "the land is inhospitable and so are we",
-      "sources": [
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2023-01-01",
-          "url": "https://theneedledrop.com/loved-list/2023/"
-        }
-      ],
-      "editorialWeight": 6,
-      "multiSourceBonus": 1,
-      "mentionCount": 1
-    },
-    {
       "artist": "L’Rain",
       "album": "Fatigue",
       "artistKey": "lrain",
@@ -704,6 +686,24 @@
       ],
       "editorialWeight": 6,
       "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "American Music Club",
+      "album": "Everclear",
+      "artistKey": "american music club",
+      "albumKey": "everclear",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-06",
+          "url": "https://pitchfork.com/reviews/albums/american-music-club-everclear/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -1114,24 +1114,6 @@
           "weight": 5,
           "publishedAt": "2026-11-23",
           "url": "https://pitchfork.com/reviews/albums/lambchop-demoed-ep/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Sheherazaad",
-      "album": "Khudgarzi",
-      "artistKey": "sheherazaad",
-      "albumKey": "khudgarzi",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-11-23",
-          "url": "https://pitchfork.com/reviews/albums/sheherazaad-khudgarzi/"
         }
       ],
       "editorialWeight": 5,
@@ -4923,6 +4905,24 @@
       "album": "Burning Desire",
       "artistKey": "mike",
       "albumKey": "burning desire",
+      "sources": [
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2023-01-01",
+          "url": "https://theneedledrop.com/loved-list/2023/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Mitski",
+      "album": "The Land Is Inhospitable and So Are We",
+      "artistKey": "mitski",
+      "albumKey": "the land is inhospitable and so are we",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -9491,24 +9491,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Mitski",
-      "album": "Nothing’s About to Happen to Me",
-      "artistKey": "mitski",
-      "albumKey": "nothings about to happen to me",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-25",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 1,
-      "mentionCount": 1
-    },
-    {
       "artist": "Purple Pilgrims",
       "album": "Given To The Night",
       "artistKey": "purple pilgrims",
@@ -13397,20 +13379,110 @@
       "mentionCount": 1
     },
     {
-      "artist": "Blut Aus Nord",
-      "album": "Ethereal Horizons",
-      "artistKey": "blut aus nord",
-      "albumKey": "ethereal horizons",
+      "artist": "Altın Gün",
+      "album": "Live on KEXP",
+      "artistKey": "alt n gun",
+      "albumKey": "live on kexp",
       "sources": [
         {
-          "sourceId": "bandcamp-album-of-the-day",
-          "sourceLabel": "Bandcamp Album of the Day",
-          "weight": 4,
-          "publishedAt": "2025-12-05",
-          "url": "https://daily.bandcamp.com/album-of-the-day/blut-aus-nord-ethereal-horizons-review"
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-06",
+          "url": "https://www.kexp.org/playlist/"
         }
       ],
-      "editorialWeight": 4,
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Girl Ultra",
+      "album": "RRRomeo",
+      "artistKey": "girl ultra",
+      "albumKey": "rrromeo",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-06",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Gudsforladt",
+      "album": "The Sword and the Scepter",
+      "artistKey": "gudsforladt",
+      "albumKey": "the sword and the scepter",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-06",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Ibibio Sound Machine",
+      "album": "Chopping Mountain",
+      "artistKey": "ibibio sound machine",
+      "albumKey": "chopping mountain",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-06",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "OSEES",
+      "album": "Live on KEXP",
+      "artistKey": "osees",
+      "albumKey": "live on kexp",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-06",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "U-Men",
+      "album": "U-Men",
+      "artistKey": "u men",
+      "albumKey": "u men",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-06",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
       "multiSourceBonus": 0,
       "mentionCount": 1
     },
@@ -13785,24 +13857,6 @@
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
           "publishedAt": "2026-12-03",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Altın Gün",
-      "album": "Live on KEXP",
-      "artistKey": "alt n gun",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-02",
           "url": "https://www.kexp.org/playlist/"
         }
       ],
@@ -14991,204 +15045,6 @@
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
           "publishedAt": "2026-11-27",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Beach Fossils",
-      "album": "Somersault",
-      "artistKey": "beach fossils",
-      "albumKey": "somersault",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-26",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Dina Summer",
-      "album": "Children Of The Night",
-      "artistKey": "dina summer",
-      "albumKey": "children of the night",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-26",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Kelela & PinkPantheress",
-      "album": "new avatar",
-      "artistKey": "kelela and pinkpantheress",
-      "albumKey": "new avatar",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-26",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Marla Kether feat. Mez",
-      "album": "Luso",
-      "artistKey": "marla kether feat mez",
-      "albumKey": "luso",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-26",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Too Many Zooz",
-      "album": "Hip Hop Instrumentals",
-      "artistKey": "too many zooz",
-      "albumKey": "hip hop instrumentals",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-26",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Death Valley Girls",
-      "album": "Welcome to Earth",
-      "artistKey": "death valley girls",
-      "albumKey": "welcome to earth",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-25",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Gillian Welch and David Rawlings",
-      "album": "Live on KEXP",
-      "artistKey": "gillian welch and david rawlings",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-25",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Growing Pains",
-      "album": "Daniel Loves Mandy Forever",
-      "artistKey": "growing pains",
-      "albumKey": "daniel loves mandy forever",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-25",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Hexteria",
-      "album": "Renaisséance",
-      "artistKey": "hexteria",
-      "albumKey": "renaisseance",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-25",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Jody Glenham",
-      "album": "Overtime (Devours Remix)",
-      "artistKey": "jody glenham",
-      "albumKey": "overtime devours remix",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-25",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Nina Simone",
-      "album": "Verve Remixed // Nina Simone",
-      "artistKey": "nina simone",
-      "albumKey": "verve remixed nina simone",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-25",
           "url": "https://www.kexp.org/playlist/"
         }
       ],

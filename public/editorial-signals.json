@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:44:52.894Z",
+  "generatedAt": "2026-12-07T21:16:20.455Z",
   "items": [
     {
       "artist": "PISS",
@@ -273,6 +273,31 @@
       "mentionCount": 2
     },
     {
+      "artist": "Tinashe",
+      "album": "Popstar",
+      "artistKey": "tinashe",
+      "albumKey": "popstar",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-06",
+          "url": "https://www.kexp.org/playlist/"
+        },
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2026-01-01",
+          "url": "https://theneedledrop.com/loved-list/2026/"
+        }
+      ],
+      "editorialWeight": 10,
+      "multiSourceBonus": 2,
+      "mentionCount": 2
+    },
+    {
       "artist": "Anton Anishchanka",
       "album": "IMŠARA",
       "artistKey": "anton anishchanka",
@@ -341,31 +366,6 @@
           "weight": 4,
           "publishedAt": "2026-10-22",
           "url": "https://daily.bandcamp.com/album-of-the-day/kill-alters-we-can-rot-together-review"
-        }
-      ],
-      "editorialWeight": 10,
-      "multiSourceBonus": 2,
-      "mentionCount": 2
-    },
-    {
-      "artist": "Interpol",
-      "album": "This Mirror Weighs a Ton",
-      "artistKey": "interpol",
-      "albumKey": "this mirror weighs a ton",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-27",
-          "url": "https://www.kexp.org/playlist/"
-        },
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2026-01-01",
-          "url": "https://theneedledrop.com/loved-list/2026/"
         }
       ],
       "editorialWeight": 10,
@@ -581,6 +581,24 @@
       "mentionCount": 1
     },
     {
+      "artist": "Tinashe",
+      "album": "BB/ANG3L",
+      "artistKey": "tinashe",
+      "albumKey": "bb ang3l",
+      "sources": [
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2023-01-01",
+          "url": "https://theneedledrop.com/loved-list/2023/"
+        }
+      ],
+      "editorialWeight": 6,
+      "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
       "artist": "L’Rain",
       "album": "Fatigue",
       "artistKey": "lrain",
@@ -686,6 +704,78 @@
       ],
       "editorialWeight": 6,
       "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Amil Raja",
+      "album": "ephemera",
+      "artistKey": "amil raja",
+      "albumKey": "ephemera",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-07",
+          "url": "https://pitchfork.com/reviews/albums/amil-raja-ephemera/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Damon Locks D Composed",
+      "album": "Dawning",
+      "artistKey": "damon locks d composed",
+      "albumKey": "dawning",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-07",
+          "url": "https://pitchfork.com/reviews/albums/damon-locks-d-composed-dawning/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Introspekt",
+      "album": "Mutant Transmissions EP",
+      "artistKey": "introspekt",
+      "albumKey": "mutant transmissions ep",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-07",
+          "url": "https://pitchfork.com/reviews/albums/introspekt-mutant-transmissions-ep/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "The Cindys",
+      "album": "Love Century",
+      "artistKey": "the cindys",
+      "albumKey": "love century",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-07",
+          "url": "https://pitchfork.com/reviews/albums/the-cindys-love-century/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -1042,78 +1132,6 @@
           "weight": 5,
           "publishedAt": "2026-11-25",
           "url": "https://pitchfork.com/reviews/albums/weird-baile-collected-rips-2004-2024/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Emma Ogier",
-      "album": "Fly 1111",
-      "artistKey": "emma ogier",
-      "albumKey": "fly 1111",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-11-24",
-          "url": "https://pitchfork.com/reviews/albums/emma-ogier-fly-1111/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Font",
-      "album": "American Bully XL",
-      "artistKey": "font",
-      "albumKey": "american bully xl",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-11-24",
-          "url": "https://pitchfork.com/reviews/albums/font-american-bully-xl/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Atlas Sound",
-      "album": "Thanatos",
-      "artistKey": "atlas sound",
-      "albumKey": "thanatos",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-11-23",
-          "url": "https://pitchfork.com/reviews/albums/atlas-sound-thanatos/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Lambchop",
-      "album": "Demoed EP",
-      "artistKey": "lambchop",
-      "albumKey": "demoed ep",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-11-23",
-          "url": "https://pitchfork.com/reviews/albums/lambchop-demoed-ep/"
         }
       ],
       "editorialWeight": 5,
@@ -1715,6 +1733,24 @@
       "mentionCount": 1
     },
     {
+      "artist": "Interpol",
+      "album": "This Mirror Weighs a Ton",
+      "artistKey": "interpol",
+      "albumKey": "this mirror weighs a ton",
+      "sources": [
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2026-01-01",
+          "url": "https://theneedledrop.com/loved-list/2026/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "James Blake",
       "album": "Trying Times",
       "artistKey": "james blake",
@@ -2079,24 +2115,6 @@
       "album": "WHACK'S MUSEUM",
       "artistKey": "tierra whack",
       "albumKey": "whacks museum",
-      "sources": [
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2026-01-01",
-          "url": "https://theneedledrop.com/loved-list/2026/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Tinashe",
-      "album": "Popstar",
-      "artistKey": "tinashe",
-      "albumKey": "popstar",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -5283,24 +5301,6 @@
       "album": "Everything Harmony",
       "artistKey": "the lemon twigs",
       "albumKey": "everything harmony",
-      "sources": [
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2023-01-01",
-          "url": "https://theneedledrop.com/loved-list/2023/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Tinashe",
-      "album": "BB/ANG3L",
-      "artistKey": "tinashe",
-      "albumKey": "bb ang3l",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -9325,6 +9325,24 @@
         }
       ],
       "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "La Tène",
+      "album": "Melnetta / Tardive",
+      "artistKey": "la tene",
+      "albumKey": "melnetta tardive",
+      "sources": [
+        {
+          "sourceId": "the-quietus",
+          "sourceLabel": "The Quietus",
+          "weight": 4,
+          "publishedAt": "2026-12-07",
+          "url": "https://thequietus.com/quietus-reviews/la-tene-melnetta-tardive/"
+        }
+      ],
+      "editorialWeight": 4,
       "multiSourceBonus": 0,
       "mentionCount": 1
     },
@@ -13379,6 +13397,42 @@
       "mentionCount": 1
     },
     {
+      "artist": "Kazdoura",
+      "album": "Markab",
+      "artistKey": "kazdoura",
+      "albumKey": "markab",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-07",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Agnes Obel",
+      "album": "The Meaning of Flowers",
+      "artistKey": "agnes obel",
+      "albumKey": "the meaning of flowers",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-06",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Altın Gün",
       "album": "Live on KEXP",
       "artistKey": "alt n gun",
@@ -13451,6 +13505,42 @@
       "mentionCount": 1
     },
     {
+      "artist": "Lowly",
+      "album": "Softy",
+      "artistKey": "lowly",
+      "albumKey": "softy",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-06",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Meshell Ndegeocello & Lianne La Havas",
+      "album": "Synonym",
+      "artistKey": "meshell ndegeocello and lianne la havas",
+      "albumKey": "synonym",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-06",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "OSEES",
       "album": "Live on KEXP",
       "artistKey": "osees",
@@ -13469,10 +13559,46 @@
       "mentionCount": 1
     },
     {
+      "artist": "Tolstoys",
+      "album": "Naked",
+      "artistKey": "tolstoys",
+      "albumKey": "naked",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-06",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "U-Men",
       "album": "U-Men",
       "artistKey": "u men",
       "albumKey": "u men",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-06",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Wyclef Jean, Robert Glasper, Godwin Louis & Patrick Pelissier",
+      "album": "Q Theory - Quantum Leap, Vol. 2",
+      "artistKey": "wyclef jean robert glasper godwin louis and patrick pelissier",
+      "albumKey": "q theory quantum leap vol 2",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -14819,24 +14945,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "ACTORS",
-      "album": "Our Love Will Live Forever",
-      "artistKey": "actors",
-      "albumKey": "our love will live forever",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-27",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "ddwy",
       "album": "Sprig Songs",
       "artistKey": "ddwy",
@@ -14877,24 +14985,6 @@
       "album": "Lévé (Pou Georges Troupé)",
       "artistKey": "edmony krater patchworks",
       "albumKey": "leve pou georges troupe",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-27",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Erykah Badu & The Alchemist feat. Kamasi Washington",
-      "album": "Before The World Blows",
-      "artistKey": "erykah badu and the alchemist feat kamasi washington",
-      "albumKey": "before the world blows",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -14985,42 +15075,6 @@
       "album": "The Whole of the Moon",
       "artistKey": "the watergirls",
       "albumKey": "the whole of the moon",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-27",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "UCHE YARA feat. TaliaBle",
-      "album": "BODYSCANNER",
-      "artistKey": "uche yara feat taliable",
-      "albumKey": "bodyscanner",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-27",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "viragezero",
-      "album": "viragezero",
-      "artistKey": "viragezero",
-      "albumKey": "viragezero",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -15568,42 +15622,6 @@
           "weight": 3,
           "publishedAt": "2026-07-24",
           "url": "https://www.indieshuffle.com/winn-winn-give-af"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Doc Rhombus",
-      "album": "Shaken Up",
-      "artistKey": "doc rhombus",
-      "albumKey": "shaken up",
-      "sources": [
-        {
-          "sourceId": "indieshuffle",
-          "sourceLabel": "IndieShuffle",
-          "weight": 3,
-          "publishedAt": "2026-07-22",
-          "url": "https://www.indieshuffle.com/doc-rhombus-shaken-up"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Rowena Wise",
-      "album": "Blood Ties",
-      "artistKey": "rowena wise",
-      "albumKey": "blood ties",
-      "sources": [
-        {
-          "sourceId": "indieshuffle",
-          "sourceLabel": "IndieShuffle",
-          "weight": 3,
-          "publishedAt": "2026-07-20",
-          "url": "https://www.indieshuffle.com/rowena-wise-blood-ties"
         }
       ],
       "editorialWeight": 3,

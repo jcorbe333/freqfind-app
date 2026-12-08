@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:16:20.455Z",
+  "generatedAt": "2026-12-08T19:57:20.241Z",
   "items": [
     {
       "artist": "PISS",
@@ -91,31 +91,6 @@
           "weight": 4,
           "publishedAt": "2026-11-03",
           "url": "https://stereogum.com/2516368/album-of-the-week-willi-carlisle-the-universal-bubba/reviews/album-of-the-week/"
-        }
-      ],
-      "editorialWeight": 11,
-      "multiSourceBonus": 2,
-      "mentionCount": 2
-    },
-    {
-      "artist": "Various Artists",
-      "album": "La Ola Nocturna: Experimental Songs and Deviant Pop from the Spanish ’80s",
-      "artistKey": "various artists",
-      "albumKey": "la ola nocturna experimental songs and deviant pop from the spanish 80s",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-11-28",
-          "url": "https://pitchfork.com/reviews/albums/various-artists-la-ola-nocturna-experimental-songs-and-deviant-pop-from-the-spanish-80s/"
-        },
-        {
-          "sourceId": "bandcamp-album-of-the-day",
-          "sourceLabel": "Bandcamp Album of the Day",
-          "weight": 4,
-          "publishedAt": "2026-11-12",
-          "url": "https://daily.bandcamp.com/album-of-the-day/various-artists-la-ola-nocturna-experimental-songs-and-deviant-pop-from-the-spanish-80s-review"
         }
       ],
       "editorialWeight": 11,
@@ -273,6 +248,56 @@
       "mentionCount": 2
     },
     {
+      "artist": "Harmony Index",
+      "album": "Lights On",
+      "artistKey": "harmony index",
+      "albumKey": "lights on",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        },
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-03",
+          "url": "https://pitchfork.com/reviews/albums/harmony-index-lights-on/"
+        }
+      ],
+      "editorialWeight": 10,
+      "multiSourceBonus": 2,
+      "mentionCount": 2
+    },
+    {
+      "artist": "Toro Y Moi",
+      "album": "Unusua",
+      "artistKey": "toro y moi",
+      "albumKey": "unusua",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        },
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-01",
+          "url": "https://pitchfork.com/reviews/albums/toro-y-moi-unusua/"
+        }
+      ],
+      "editorialWeight": 10,
+      "multiSourceBonus": 2,
+      "mentionCount": 2
+    },
+    {
       "artist": "Tinashe",
       "album": "Popstar",
       "artistKey": "tinashe",
@@ -316,31 +341,6 @@
           "weight": 4,
           "publishedAt": "2026-11-30",
           "url": "https://thequietus.com/quietus-reviews/anton-anishchanka-imsara-review/"
-        }
-      ],
-      "editorialWeight": 10,
-      "multiSourceBonus": 2,
-      "mentionCount": 2
-    },
-    {
-      "artist": "Liz Harris",
-      "album": "Music for Two Films About Water",
-      "artistKey": "liz harris",
-      "albumKey": "music for two films about water",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        },
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-11-27",
-          "url": "https://pitchfork.com/reviews/albums/liz-harris-music-for-two-films-about-water/"
         }
       ],
       "editorialWeight": 10,
@@ -473,6 +473,24 @@
       "mentionCount": 2
     },
     {
+      "artist": "Ninajirachi",
+      "album": "I Love My Computer, All My Friends Are Inside It",
+      "artistKey": "ninajirachi",
+      "albumKey": "i love my computer all my friends are inside it",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-08",
+          "url": "https://pitchfork.com/reviews/albums/ninajirachi-i-love-my-computer-all-my-friends-are-inside-it/"
+        }
+      ],
+      "editorialWeight": 6,
+      "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
       "artist": "Various Artists",
       "album": "Grand Theft Auto VI: The Album (Deluxe Edition)",
       "artistKey": "various artists",
@@ -513,6 +531,24 @@
       "album": "Heavy Metal (2024)",
       "artistKey": "cameron winter",
       "albumKey": "heavy metal 2024",
+      "sources": [
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2025-01-02",
+          "url": "https://theneedledrop.com/loved-list/2025/"
+        }
+      ],
+      "editorialWeight": 6,
+      "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Ninajirachi",
+      "album": "I Love My Computer",
+      "artistKey": "ninajirachi",
+      "albumKey": "i love my computer",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -707,6 +743,60 @@
       "mentionCount": 1
     },
     {
+      "artist": "Belly Gang Kushington",
+      "album": "GOOD DOPE SELL ITSELF",
+      "artistKey": "belly gang kushington",
+      "albumKey": "good dope sell itself",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-08",
+          "url": "https://pitchfork.com/reviews/albums/belly-gang-kushington-good-dope-sell-itself/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Rockie Rode",
+      "album": "Babylon",
+      "artistKey": "rockie rode",
+      "albumKey": "babylon",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-08",
+          "url": "https://pitchfork.com/reviews/albums/rockie-rode-babylon/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Various Artists",
+      "album": "TELLUS: The Audio Cassette Magazine, Vol. 1",
+      "artistKey": "various artists",
+      "albumKey": "tellus the audio cassette magazine vol 1",
+      "sources": [
+        {
+          "sourceId": "the-quietus",
+          "sourceLabel": "The Quietus",
+          "weight": 4,
+          "publishedAt": "2026-12-08",
+          "url": "https://thequietus.com/quietus-reviews/various-artists-tellus-the-audio-cassette-magazine-vol-1-review/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
       "artist": "Amil Raja",
       "album": "ephemera",
       "artistKey": "amil raja",
@@ -862,24 +952,6 @@
           "weight": 5,
           "publishedAt": "2026-12-04",
           "url": "https://pitchfork.com/reviews/albums/slayyyter-worst-man-in-america/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Harmony Index",
-      "album": "Lights On",
-      "artistKey": "harmony index",
-      "albumKey": "lights on",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-03",
-          "url": "https://pitchfork.com/reviews/albums/harmony-index-lights-on/"
         }
       ],
       "editorialWeight": 5,
@@ -1049,24 +1121,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Toro Y Moi",
-      "album": "Unusua",
-      "artistKey": "toro y moi",
-      "albumKey": "unusua",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-01",
-          "url": "https://pitchfork.com/reviews/albums/toro-y-moi-unusua/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Uniiqu3",
       "album": "Mass Appeal",
       "artistKey": "uniiqu3",
@@ -1078,24 +1132,6 @@
           "weight": 5,
           "publishedAt": "2026-12-01",
           "url": "https://pitchfork.com/reviews/albums/uniiqu3-mass-appeal/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Polygonia Simon Popp",
-      "album": "Apiformes",
-      "artistKey": "polygonia simon popp",
-      "albumKey": "apiformes",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-11-30",
-          "url": "https://pitchfork.com/reviews/albums/polygonia-simon-popp-apiformes/"
         }
       ],
       "editorialWeight": 5,
@@ -1121,21 +1157,21 @@
       "mentionCount": 1
     },
     {
-      "artist": "Weird Baile",
-      "album": "Collected Rips 2004-2024",
-      "artistKey": "weird baile",
-      "albumKey": "collected rips 2004 2024",
+      "artist": "Various Artists",
+      "album": "La Ola Nocturna: Experimental Songs and Deviant Pop from the Spanish ’80s",
+      "artistKey": "various artists",
+      "albumKey": "la ola nocturna experimental songs and deviant pop from the spanish 80s",
       "sources": [
         {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-11-25",
-          "url": "https://pitchfork.com/reviews/albums/weird-baile-collected-rips-2004-2024/"
+          "sourceId": "bandcamp-album-of-the-day",
+          "sourceLabel": "Bandcamp Album of the Day",
+          "weight": 4,
+          "publishedAt": "2026-11-12",
+          "url": "https://daily.bandcamp.com/album-of-the-day/various-artists-la-ola-nocturna-experimental-songs-and-deviant-pop-from-the-spanish-80s-review"
         }
       ],
       "editorialWeight": 5,
-      "multiSourceBonus": 0,
+      "multiSourceBonus": 1,
       "mentionCount": 1
     },
     {
@@ -2961,24 +2997,6 @@
       "album": "The Sword & the Soaring",
       "artistKey": "navy blue",
       "albumKey": "the sword and the soaring",
-      "sources": [
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2025-01-02",
-          "url": "https://theneedledrop.com/loved-list/2025/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Ninajirachi",
-      "album": "I Love My Computer",
-      "artistKey": "ninajirachi",
-      "albumKey": "i love my computer",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -9329,6 +9347,60 @@
       "mentionCount": 1
     },
     {
+      "artist": "Mohammad Syfkhan",
+      "album": "I Love You Ireland",
+      "artistKey": "mohammad syfkhan",
+      "albumKey": "i love you ireland",
+      "sources": [
+        {
+          "sourceId": "the-quietus",
+          "sourceLabel": "The Quietus",
+          "weight": 4,
+          "publishedAt": "2026-12-08",
+          "url": "https://thequietus.com/quietus-reviews/mohammad-syfkhan-i-love-you-ireland-review/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Roc Marciano",
+      "album": "Mount Marci II",
+      "artistKey": "roc marciano",
+      "albumKey": "mount marci ii",
+      "sources": [
+        {
+          "sourceId": "stereogum-album-of-the-week",
+          "sourceLabel": "Stereogum Album of the Week",
+          "weight": 4,
+          "publishedAt": "2026-12-08",
+          "url": "https://stereogum.com/2530073/album-of-the-week-roc-marciano-mount-marci-ii/reviews/album-of-the-week/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Scotch Rolex",
+      "album": "崩れた記録 Kuzureta Kiroku",
+      "artistKey": "scotch rolex",
+      "albumKey": "kuzureta kiroku",
+      "sources": [
+        {
+          "sourceId": "bandcamp-album-of-the-day",
+          "sourceLabel": "Bandcamp Album of the Day",
+          "weight": 4,
+          "publishedAt": "2026-12-08",
+          "url": "https://daily.bandcamp.com/album-of-the-day/scotch-rolex-kuzureta-kiroku-review"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "La Tène",
       "album": "Melnetta / Tardive",
       "artistKey": "la tene",
@@ -12875,24 +12947,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Various Artists&#8217;",
-      "album": "HELP(2)",
-      "artistKey": "various artists and 8217",
-      "albumKey": "help 2",
-      "sources": [
-        {
-          "sourceId": "stereogum-album-of-the-week",
-          "sourceLabel": "Stereogum Album of the Week",
-          "weight": 4,
-          "publishedAt": "2026-03-03",
-          "url": "https://stereogum.com/2490550/album-of-the-week-war-childs-help2/reviews/album-of-the-week/"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "EXEK",
       "album": "Prove The Mountains Move",
       "artistKey": "exek",
@@ -13393,6 +13447,510 @@
         }
       ],
       "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Alex Albrecht",
+      "album": "The Sky EP",
+      "artistKey": "alex albrecht",
+      "albumKey": "the sky ep",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Atlas Sound",
+      "album": "Thanatos",
+      "artistKey": "atlas sound",
+      "albumKey": "thanatos",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Avalon Emerson & The Charm",
+      "album": "Written Into Changes",
+      "artistKey": "avalon emerson and the charm",
+      "albumKey": "written into changes",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Beatrice M.",
+      "album": "Sinking",
+      "artistKey": "beatrice m",
+      "albumKey": "sinking",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Burial",
+      "album": "Shy Occult / Laters",
+      "artistKey": "burial",
+      "albumKey": "shy occult laters",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Conrad Subs",
+      "album": "Straight Up Jungle: Volume 5",
+      "artistKey": "conrad subs",
+      "albumKey": "straight up jungle volume 5",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "DJ Manny",
+      "album": "Will Be Dancing EP",
+      "artistKey": "dj manny",
+      "albumKey": "will be dancing ep",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "DJ Sofa",
+      "album": "SUBB Selections Vol.3",
+      "artistKey": "dj sofa",
+      "albumKey": "subb selections vol 3",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Donato Dozzy",
+      "album": "Astro",
+      "artistKey": "donato dozzy",
+      "albumKey": "astro",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "High Contrast",
+      "album": "Anti/Thesis: Vol. 3",
+      "artistKey": "high contrast",
+      "albumKey": "anti thesis vol 3",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Hoax & Hugh Hardie",
+      "album": "HOSPITAL30",
+      "artistKey": "hoax and hugh hardie",
+      "albumKey": "hospital30",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Jimi Jules & Modern Tales",
+      "album": "Whisper to Me",
+      "artistKey": "jimi jules and modern tales",
+      "albumKey": "whisper to me",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Kublai",
+      "album": "Feel Me VIP / Is This Real",
+      "artistKey": "kublai",
+      "albumKey": "feel me vip is this real",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Lancer",
+      "album": "If I Hurt Myself",
+      "artistKey": "lancer",
+      "albumKey": "if i hurt myself",
+      "sources": [
+        {
+          "sourceId": "indieshuffle",
+          "sourceLabel": "IndieShuffle",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.indieshuffle.com/lancer-if-i-hurt-myself"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Lulacruza",
+      "album": "A Guide to the Birdsong Remixed",
+      "artistKey": "lulacruza",
+      "albumKey": "a guide to the birdsong remixed",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Nathan Melja",
+      "album": "108",
+      "artistKey": "nathan melja",
+      "albumKey": "108",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Not Even Noticed",
+      "album": "Space Beyond Noise Remixes",
+      "artistKey": "not even noticed",
+      "albumKey": "space beyond noise remixes",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Roza Terenzi",
+      "album": "RUST",
+      "artistKey": "roza terenzi",
+      "albumKey": "rust",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Sessa",
+      "album": "Everybody's Got a Song to Sing",
+      "artistKey": "sessa",
+      "albumKey": "everybodys got a song to sing",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Space Ghost",
+      "album": "Back From Reality",
+      "artistKey": "space ghost",
+      "albumKey": "back from reality",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Spekki Webu",
+      "album": "Bootstrap Paradox",
+      "artistKey": "spekki webu",
+      "albumKey": "bootstrap paradox",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Sports Café",
+      "album": "Sports Café",
+      "artistKey": "sports cafe",
+      "albumKey": "sports cafe",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Star Moles",
+      "album": "Highway to Hell",
+      "artistKey": "star moles",
+      "albumKey": "highway to hell",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Steven Halpern",
+      "album": "Inner Space",
+      "artistKey": "steven halpern",
+      "albumKey": "inner space",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Tim Reaper & Takuya Nakamura",
+      "album": "Broken Jazz",
+      "artistKey": "tim reaper and takuya nakamura",
+      "albumKey": "broken jazz",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Vanessa Bedoret",
+      "album": "About Time",
+      "artistKey": "vanessa bedoret",
+      "albumKey": "about time",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Visit Me",
+      "album": "Daystar",
+      "artistKey": "visit me",
+      "albumKey": "daystar",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Wendy Eisenberg",
+      "album": "Wendy Eisenberg",
+      "artistKey": "wendy eisenberg",
+      "albumKey": "wendy eisenberg",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
       "multiSourceBonus": 0,
       "mentionCount": 1
     },
@@ -14261,6 +14819,24 @@
       "mentionCount": 1
     },
     {
+      "artist": "Liz Harris",
+      "album": "Music For Two Films About Water",
+      "artistKey": "liz harris",
+      "albumKey": "music for two films about water",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-01",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Loidis",
       "album": "From the Toolkit of Lovers",
       "artistKey": "loidis",
@@ -14945,96 +15521,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "ddwy",
-      "album": "Sprig Songs",
-      "artistKey": "ddwy",
-      "albumKey": "sprig songs",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-27",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Desire",
-      "album": "KARL (Original Soundtrack)",
-      "artistKey": "desire",
-      "albumKey": "karl original soundtrack",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-27",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Edmony Krater / Patchworks",
-      "album": "Lévé (Pou Georges Troupé)",
-      "artistKey": "edmony krater patchworks",
-      "albumKey": "leve pou georges troupe",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-27",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Juno Togiak",
-      "album": "Dead Cold, a Liar",
-      "artistKey": "juno togiak",
-      "albumKey": "dead cold a liar",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-27",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Kaazi",
-      "album": "Earth E",
-      "artistKey": "kaazi",
-      "albumKey": "earth e",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-27",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Mark William Lewis",
       "album": "Tomorrow is Perfect",
       "artistKey": "mark william lewis",
@@ -15046,60 +15532,6 @@
           "weight": 3,
           "publishedAt": "2026-11-27",
           "url": "https://www.indieshuffle.com/mark-william-lewis-tomorrow-is-perfect"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Steve Verdugo",
-      "album": "Skyrager Presents: Coconut Dreams",
-      "artistKey": "steve verdugo",
-      "albumKey": "skyrager presents coconut dreams",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-27",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "The Watergirls",
-      "album": "The Whole of the Moon",
-      "artistKey": "the watergirls",
-      "albumKey": "the whole of the moon",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-27",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Yuka Mizuhara",
-      "album": "Moon Dust",
-      "artistKey": "yuka mizuhara",
-      "albumKey": "moon dust",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-27",
-          "url": "https://www.kexp.org/playlist/"
         }
       ],
       "editorialWeight": 3,
@@ -15586,42 +16018,6 @@
           "weight": 3,
           "publishedAt": "2026-07-28",
           "url": "https://www.indieshuffle.com/balming-tiger-oui"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Retro Kid",
-      "album": "Let It Out",
-      "artistKey": "retro kid",
-      "albumKey": "let it out",
-      "sources": [
-        {
-          "sourceId": "indieshuffle",
-          "sourceLabel": "IndieShuffle",
-          "weight": 3,
-          "publishedAt": "2026-07-25",
-          "url": "https://www.indieshuffle.com/retro-kid-let-it-out"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Winn Winn",
-      "album": "give af",
-      "artistKey": "winn winn",
-      "albumKey": "give af",
-      "sources": [
-        {
-          "sourceId": "indieshuffle",
-          "sourceLabel": "IndieShuffle",
-          "weight": 3,
-          "publishedAt": "2026-07-24",
-          "url": "https://www.indieshuffle.com/winn-winn-give-af"
         }
       ],
       "editorialWeight": 3,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:57:20.241Z",
+  "generatedAt": "2026-12-09T22:59:23.257Z",
   "items": [
     {
       "artist": "PISS",
@@ -15,13 +15,6 @@
           "url": "https://thequietus.com/quietus-reviews/piss-you-made-me-skin-on-linen-review/"
         },
         {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-11-30",
-          "url": "https://pitchfork.com/reviews/albums/piss-you-made-me-skin-on-linen/"
-        },
-        {
           "sourceId": "bandcamp-album-of-the-day",
           "sourceLabel": "Bandcamp Album of the Day",
           "weight": 4,
@@ -34,38 +27,6 @@
           "weight": 5,
           "publishedAt": "2026-01-01",
           "url": "https://theneedledrop.com/loved-list/2026/"
-        }
-      ],
-      "editorialWeight": 20,
-      "multiSourceBonus": 2,
-      "mentionCount": 4
-    },
-    {
-      "artist": "Josh Johnson",
-      "album": "Animative",
-      "artistKey": "josh johnson",
-      "albumKey": "animative",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-11-30",
-          "url": "https://pitchfork.com/reviews/albums/josh-johnson-animative/"
-        },
-        {
-          "sourceId": "bandcamp-album-of-the-day",
-          "sourceLabel": "Bandcamp Album of the Day",
-          "weight": 4,
-          "publishedAt": "2026-10-28",
-          "url": "https://daily.bandcamp.com/album-of-the-day/josh-johnson-animative-review"
-        },
-        {
-          "sourceId": "stereogum-album-of-the-week",
-          "sourceLabel": "Stereogum Album of the Week",
-          "weight": 4,
-          "publishedAt": "2026-10-20",
-          "url": "https://stereogum.com/2515021/album-of-the-week-josh-johnson-animative/reviews/album-of-the-week/"
         }
       ],
       "editorialWeight": 15,
@@ -323,49 +284,24 @@
       "mentionCount": 2
     },
     {
-      "artist": "Anton Anishchanka",
-      "album": "IMŠARA",
-      "artistKey": "anton anishchanka",
-      "albumKey": "imsara",
+      "artist": "Josh Johnson",
+      "album": "Animative",
+      "artistKey": "josh johnson",
+      "albumKey": "animative",
       "sources": [
         {
           "sourceId": "bandcamp-album-of-the-day",
           "sourceLabel": "Bandcamp Album of the Day",
           "weight": 4,
-          "publishedAt": "2026-12-01",
-          "url": "https://daily.bandcamp.com/album-of-the-day/anton-anishchanka-imsara-review"
+          "publishedAt": "2026-10-28",
+          "url": "https://daily.bandcamp.com/album-of-the-day/josh-johnson-animative-review"
         },
         {
-          "sourceId": "the-quietus",
-          "sourceLabel": "The Quietus",
+          "sourceId": "stereogum-album-of-the-week",
+          "sourceLabel": "Stereogum Album of the Week",
           "weight": 4,
-          "publishedAt": "2026-11-30",
-          "url": "https://thequietus.com/quietus-reviews/anton-anishchanka-imsara-review/"
-        }
-      ],
-      "editorialWeight": 10,
-      "multiSourceBonus": 2,
-      "mentionCount": 2
-    },
-    {
-      "artist": "Kill Alters",
-      "album": "We Can Rot Together",
-      "artistKey": "kill alters",
-      "albumKey": "we can rot together",
-      "sources": [
-        {
-          "sourceId": "the-quietus",
-          "sourceLabel": "The Quietus",
-          "weight": 4,
-          "publishedAt": "2026-11-30",
-          "url": "https://thequietus.com/quietus-reviews/kill-alters-we-can-rot-together-review/"
-        },
-        {
-          "sourceId": "bandcamp-album-of-the-day",
-          "sourceLabel": "Bandcamp Album of the Day",
-          "weight": 4,
-          "publishedAt": "2026-10-22",
-          "url": "https://daily.bandcamp.com/album-of-the-day/kill-alters-we-can-rot-together-review"
+          "publishedAt": "2026-10-20",
+          "url": "https://stereogum.com/2515021/album-of-the-week-josh-johnson-animative/reviews/album-of-the-week/"
         }
       ],
       "editorialWeight": 10,
@@ -471,6 +407,49 @@
       "editorialWeight": 10,
       "multiSourceBonus": 2,
       "mentionCount": 2
+    },
+    {
+      "artist": "June McDoom",
+      "album": "Follow The Light",
+      "artistKey": "june mcdoom",
+      "albumKey": "follow the light",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-09",
+          "url": "https://www.kexp.org/playlist/"
+        },
+        {
+          "sourceId": "bandcamp-album-of-the-day",
+          "sourceLabel": "Bandcamp Album of the Day",
+          "weight": 4,
+          "publishedAt": "2026-10-21",
+          "url": "https://daily.bandcamp.com/album-of-the-day/june-mcdoom-follow-the-light-review"
+        }
+      ],
+      "editorialWeight": 9,
+      "multiSourceBonus": 2,
+      "mentionCount": 2
+    },
+    {
+      "artist": "Burial",
+      "album": "Shy Occult / Laters EP",
+      "artistKey": "burial",
+      "albumKey": "shy occult laters ep",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-09",
+          "url": "https://pitchfork.com/reviews/albums/burial-shy-occult-laters-ep/"
+        }
+      ],
+      "editorialWeight": 6,
+      "multiSourceBonus": 1,
+      "mentionCount": 1
     },
     {
       "artist": "Ninajirachi",
@@ -740,6 +719,60 @@
       ],
       "editorialWeight": 6,
       "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Cleo Sol",
+      "album": "Gentlewoman",
+      "artistKey": "cleo sol",
+      "albumKey": "gentlewoman",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-09",
+          "url": "https://pitchfork.com/reviews/albums/cleo-sol-gentlewoman/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Eliane Radigue",
+      "album": "Occam XIII, Occam River XI, Occam V",
+      "artistKey": "eliane radigue",
+      "albumKey": "occam xiii occam river xi occam v",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-09",
+          "url": "https://pitchfork.com/reviews/albums/eliane-radigue-occam-xiii-occam-river-xi-occam-v/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Polo Perks",
+      "album": "3500",
+      "artistKey": "polo perks",
+      "albumKey": "3500",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-09",
+          "url": "https://pitchfork.com/reviews/albums/polo-perks-3500/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -1114,42 +1147,6 @@
           "weight": 5,
           "publishedAt": "2026-12-01",
           "url": "https://pitchfork.com/reviews/albums/sob-x-rbe-from-the-land/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Uniiqu3",
-      "album": "Mass Appeal",
-      "artistKey": "uniiqu3",
-      "albumKey": "mass appeal",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-01",
-          "url": "https://pitchfork.com/reviews/albums/uniiqu3-mass-appeal/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Real Bad Man Fly Anakin",
-      "album": "Bad Blade",
-      "artistKey": "real bad man fly anakin",
-      "albumKey": "bad blade",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-11-30",
-          "url": "https://pitchfork.com/reviews/albums/real-bad-man-fly-anakin-bad-blade/"
         }
       ],
       "editorialWeight": 5,
@@ -9347,6 +9344,60 @@
       "mentionCount": 1
     },
     {
+      "artist": "Abstract Concrete",
+      "album": "Guilty Buildings",
+      "artistKey": "abstract concrete",
+      "albumKey": "guilty buildings",
+      "sources": [
+        {
+          "sourceId": "the-quietus",
+          "sourceLabel": "The Quietus",
+          "weight": 4,
+          "publishedAt": "2026-12-09",
+          "url": "https://thequietus.com/quietus-reviews/abstract-concrete-guilty-buildings-review/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "PENPALS",
+      "album": "PENP4LS",
+      "artistKey": "penpals",
+      "albumKey": "penp4ls",
+      "sources": [
+        {
+          "sourceId": "bandcamp-album-of-the-day",
+          "sourceLabel": "Bandcamp Album of the Day",
+          "weight": 4,
+          "publishedAt": "2026-12-09",
+          "url": "https://daily.bandcamp.com/album-of-the-day/penpals-penp4ls-review"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Burial",
+      "album": "Shy Occult / Laters",
+      "artistKey": "burial",
+      "albumKey": "shy occult laters",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
       "artist": "Mohammad Syfkhan",
       "album": "I Love You Ireland",
       "artistKey": "mohammad syfkhan",
@@ -9484,6 +9535,24 @@
           "weight": 4,
           "publishedAt": "2026-12-02",
           "url": "https://thequietus.com/quietus-reviews/lael-neale-as-killers-do-review/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Anton Anishchanka",
+      "album": "IMŠARA",
+      "artistKey": "anton anishchanka",
+      "albumKey": "imsara",
+      "sources": [
+        {
+          "sourceId": "bandcamp-album-of-the-day",
+          "sourceLabel": "Bandcamp Album of the Day",
+          "weight": 4,
+          "publishedAt": "2026-12-01",
+          "url": "https://daily.bandcamp.com/album-of-the-day/anton-anishchanka-imsara-review"
         }
       ],
       "editorialWeight": 4,
@@ -10013,17 +10082,17 @@
       "mentionCount": 1
     },
     {
-      "artist": "June McDoom",
-      "album": "Follow The Light",
-      "artistKey": "june mcdoom",
-      "albumKey": "follow the light",
+      "artist": "Kill Alters",
+      "album": "We Can Rot Together",
+      "artistKey": "kill alters",
+      "albumKey": "we can rot together",
       "sources": [
         {
           "sourceId": "bandcamp-album-of-the-day",
           "sourceLabel": "Bandcamp Album of the Day",
           "weight": 4,
-          "publishedAt": "2026-10-21",
-          "url": "https://daily.bandcamp.com/album-of-the-day/june-mcdoom-follow-the-light-review"
+          "publishedAt": "2026-10-22",
+          "url": "https://daily.bandcamp.com/album-of-the-day/kill-alters-we-can-rot-together-review"
         }
       ],
       "editorialWeight": 4,
@@ -13451,6 +13520,24 @@
       "mentionCount": 1
     },
     {
+      "artist": "En Attendant Ana",
+      "album": "Glitch Out",
+      "artistKey": "en attendant ana",
+      "albumKey": "glitch out",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-09",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Alex Albrecht",
       "album": "The Sky EP",
       "artistKey": "alex albrecht",
@@ -13509,24 +13596,6 @@
       "album": "Sinking",
       "artistKey": "beatrice m",
       "albumKey": "sinking",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-08",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Burial",
-      "album": "Shy Occult / Laters",
-      "artistKey": "burial",
-      "albumKey": "shy occult laters",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -15233,24 +15302,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Blue Canopy",
-      "album": "Mild Anxiety",
-      "artistKey": "blue canopy",
-      "albumKey": "mild anxiety",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-29",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "El Michels Affair & Clairo",
       "album": "Lavender Buds b/w Nettle Leaves",
       "artistKey": "el michels affair and clairo",
@@ -15273,24 +15324,6 @@
       "album": "Factoid Happiness",
       "artistKey": "kaktus einarsson with john grant",
       "albumKey": "factoid happiness",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-29",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Logic1000 feat. Christine and the Queens",
-      "album": "The Only One (feat. Christine and the Queens) (Hercules & Love Affair Remix)",
-      "artistKey": "logic1000 feat christine and the queens",
-      "albumKey": "the only one feat christine and the queens hercules and love affair remix",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -15333,186 +15366,6 @@
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
           "publishedAt": "2026-11-29",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Angine de Poitrine",
-      "album": "Live on KEXP",
-      "artistKey": "angine de poitrine",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-28",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "CHXMERAS",
-      "album": "Folk Wisdom",
-      "artistKey": "chxmeras",
-      "albumKey": "folk wisdom",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-28",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "FONTINE",
-      "album": "Imposter/Spent",
-      "artistKey": "fontine",
-      "albumKey": "imposter spent",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-28",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Imperial Teen",
-      "album": "All Over You",
-      "artistKey": "imperial teen",
-      "albumKey": "all over you",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-28",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Jamie She",
-      "album": "Christmas EP 2",
-      "artistKey": "jamie she",
-      "albumKey": "christmas ep 2",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-28",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Kalia Vandever, Dave Harrington",
-      "album": "Evergreen",
-      "artistKey": "kalia vandever dave harrington",
-      "albumKey": "evergreen",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-28",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Ken Pomeroy",
-      "album": "Buckertoo",
-      "artistKey": "ken pomeroy",
-      "albumKey": "buckertoo",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-28",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "MĀ",
-      "album": "Kopikopi",
-      "artistKey": "ma",
-      "albumKey": "kopikopi",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-28",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "T.J Keanu Tario, Kalia Vandever, Hāwane Rios",
-      "album": "Ea through Ea",
-      "artistKey": "t j keanu tario kalia vandever hawane rios",
-      "albumKey": "ea through ea",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-28",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "The Neighborhood Kids & Raina Simone",
-      "album": "VOICE OF THE REVOLUTION",
-      "artistKey": "the neighborhood kids and raina simone",
-      "albumKey": "voice of the revolution",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-28",
           "url": "https://www.kexp.org/playlist/"
         }
       ],

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:59:23.257Z",
+  "generatedAt": "2026-12-11T00:57:34.679Z",
   "items": [
     {
       "artist": "PISS",
@@ -32,31 +32,6 @@
       "editorialWeight": 15,
       "multiSourceBonus": 2,
       "mentionCount": 3
-    },
-    {
-      "artist": "Willi Carlisle",
-      "album": "The Universal Bubba",
-      "artistKey": "willi carlisle",
-      "albumKey": "the universal bubba",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-01",
-          "url": "https://pitchfork.com/reviews/albums/willi-carlisle-the-universal-bubba/"
-        },
-        {
-          "sourceId": "stereogum-album-of-the-week",
-          "sourceLabel": "Stereogum Album of the Week",
-          "weight": 4,
-          "publishedAt": "2026-11-03",
-          "url": "https://stereogum.com/2516368/album-of-the-week-willi-carlisle-the-universal-bubba/reviews/album-of-the-week/"
-        }
-      ],
-      "editorialWeight": 11,
-      "multiSourceBonus": 2,
-      "mentionCount": 2
     },
     {
       "artist": "Cameron Winter",
@@ -227,31 +202,6 @@
           "weight": 5,
           "publishedAt": "2026-12-03",
           "url": "https://pitchfork.com/reviews/albums/harmony-index-lights-on/"
-        }
-      ],
-      "editorialWeight": 10,
-      "multiSourceBonus": 2,
-      "mentionCount": 2
-    },
-    {
-      "artist": "Toro Y Moi",
-      "album": "Unusua",
-      "artistKey": "toro y moi",
-      "albumKey": "unusua",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-08",
-          "url": "https://www.kexp.org/playlist/"
-        },
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-01",
-          "url": "https://pitchfork.com/reviews/albums/toro-y-moi-unusua/"
         }
       ],
       "editorialWeight": 10,
@@ -488,24 +438,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "GENA",
-      "album": "The Pleasure Is Yours",
-      "artistKey": "gena",
-      "albumKey": "the pleasure is yours",
-      "sources": [
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2026-01-01",
-          "url": "https://theneedledrop.com/loved-list/2026/"
-        }
-      ],
-      "editorialWeight": 6,
-      "multiSourceBonus": 1,
-      "mentionCount": 1
-    },
-    {
       "artist": "Cameron Winter",
       "album": "Heavy Metal (2024)",
       "artistKey": "cameron winter",
@@ -719,6 +651,78 @@
       ],
       "editorialWeight": 6,
       "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "2 Chainz",
+      "album": "Playaz Only Live Once",
+      "artistKey": "2 chainz",
+      "albumKey": "playaz only live once",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-10",
+          "url": "https://pitchfork.com/reviews/albums/2-chainz-playaz-only-live-once/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Catherine Elicson",
+      "album": "River of Fat",
+      "artistKey": "catherine elicson",
+      "albumKey": "river of fat",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-10",
+          "url": "https://pitchfork.com/reviews/albums/catherine-elicson-river-of-fat/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Flora Hibberd",
+      "album": "Mammoth",
+      "artistKey": "flora hibberd",
+      "albumKey": "mammoth",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-10",
+          "url": "https://pitchfork.com/reviews/albums/flora-hibberd-mammoth/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Happydranker",
+      "album": "The Clean Up Crew - Volume 1",
+      "artistKey": "happydranker",
+      "albumKey": "the clean up crew volume 1",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-10",
+          "url": "https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -1082,24 +1086,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Torture Methods",
-      "album": "Dark Realities for the Quasi-Angelic",
-      "artistKey": "torture methods",
-      "albumKey": "dark realities for the quasi angelic",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-02",
-          "url": "https://pitchfork.com/reviews/albums/torture-methods-dark-realities-for-the-quasi-angelic/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Tra Phaidin",
       "album": "Cloch ‘s Claí",
       "artistKey": "tra phaidin",
@@ -1133,24 +1119,6 @@
       ],
       "editorialWeight": 5,
       "multiSourceBonus": 1,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Sob X Rbe",
-      "album": "From the Land",
-      "artistKey": "sob x rbe",
-      "albumKey": "from the land",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-01",
-          "url": "https://pitchfork.com/reviews/albums/sob-x-rbe-from-the-land/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -1626,6 +1594,24 @@
       "album": "ii",
       "artistKey": "denzel curry and kenneth blume",
       "albumKey": "ii",
+      "sources": [
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2026-01-01",
+          "url": "https://theneedledrop.com/loved-list/2026/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "GENA",
+      "album": "The Pleasure Is Yours",
+      "artistKey": "gena",
+      "albumKey": "the pleasure is yours",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -9344,6 +9330,42 @@
       "mentionCount": 1
     },
     {
+      "artist": "Power Chords",
+      "album": "Power Chords",
+      "artistKey": "power chords",
+      "albumKey": "power chords",
+      "sources": [
+        {
+          "sourceId": "the-quietus",
+          "sourceLabel": "The Quietus",
+          "weight": 4,
+          "publishedAt": "2026-12-10",
+          "url": "https://thequietus.com/quietus-reviews/power-chords-power-chords-review/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Shane Butler",
+      "album": "Heavy Debt",
+      "artistKey": "shane butler",
+      "albumKey": "heavy debt",
+      "sources": [
+        {
+          "sourceId": "bandcamp-album-of-the-day",
+          "sourceLabel": "Bandcamp Album of the Day",
+          "weight": 4,
+          "publishedAt": "2026-12-10",
+          "url": "https://daily.bandcamp.com/album-of-the-day/shane-butler-heavy-debt-review"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Abstract Concrete",
       "album": "Guilty Buildings",
       "artistKey": "abstract concrete",
@@ -9560,42 +9582,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Gordan",
-      "album": "Gastarbeiter",
-      "artistKey": "gordan",
-      "albumKey": "gastarbeiter",
-      "sources": [
-        {
-          "sourceId": "the-quietus",
-          "sourceLabel": "The Quietus",
-          "weight": 4,
-          "publishedAt": "2026-12-01",
-          "url": "https://thequietus.com/quietus-reviews/gordan-gastarbeiter-review/"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Inturist",
-      "album": "Beige",
-      "artistKey": "inturist",
-      "albumKey": "beige",
-      "sources": [
-        {
-          "sourceId": "the-quietus",
-          "sourceLabel": "The Quietus",
-          "weight": 4,
-          "publishedAt": "2026-12-01",
-          "url": "https://thequietus.com/quietus-reviews/inturist-beige-review/"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "King Gizzard &amp; The Lizard Wizard",
       "album": "Entropy",
       "artistKey": "king gizzard and amp the lizard wizard",
@@ -9629,24 +9615,6 @@
       ],
       "editorialWeight": 4,
       "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "GENA",
-      "album": "Lead It Up (KAYTRANADA Remix)",
-      "artistKey": "gena",
-      "albumKey": "lead it up kaytranada remix",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-29",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 1,
       "mentionCount": 1
     },
     {
@@ -9967,6 +9935,24 @@
           "weight": 4,
           "publishedAt": "2026-11-03",
           "url": "https://daily.bandcamp.com/album-of-the-day/moses-boyd-songs-for-sinners-review"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Willi Carlisle",
+      "album": "The Universal Bubba",
+      "artistKey": "willi carlisle",
+      "albumKey": "the universal bubba",
+      "sources": [
+        {
+          "sourceId": "stereogum-album-of-the-week",
+          "sourceLabel": "Stereogum Album of the Week",
+          "weight": 4,
+          "publishedAt": "2026-11-03",
+          "url": "https://stereogum.com/2516368/album-of-the-week-willi-carlisle-the-universal-bubba/reviews/album-of-the-week/"
         }
       ],
       "editorialWeight": 4,
@@ -13520,6 +13506,78 @@
       "mentionCount": 1
     },
     {
+      "artist": "Busta Rhymes & J Dilla feat. D’Angelo",
+      "album": "DILLAGENCE II",
+      "artistKey": "busta rhymes and j dilla feat dangelo",
+      "albumKey": "dillagence ii",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-10",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "D’Angelo & Slingbaum",
+      "album": "Kamikazi",
+      "artistKey": "dangelo and slingbaum",
+      "albumKey": "kamikazi",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-10",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Lucha Luna",
+      "album": "BRILLA BRILLA (REMIXED)",
+      "artistKey": "lucha luna",
+      "albumKey": "brilla brilla remixed",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-10",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Rochelle Jordan",
+      "album": "Disc 4",
+      "artistKey": "rochelle jordan",
+      "albumKey": "disc 4",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-10",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "En Attendant Ana",
       "album": "Glitch Out",
       "artistKey": "en attendant ana",
@@ -13956,6 +14014,24 @@
       "album": "Broken Jazz",
       "artistKey": "tim reaper and takuya nakamura",
       "albumKey": "broken jazz",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Toro y Moi",
+      "album": "Unusua",
+      "artistKey": "toro y moi",
+      "albumKey": "unusua",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -15050,46 +15126,10 @@
       "mentionCount": 1
     },
     {
-      "artist": "Another Dancer",
-      "album": "The Plot",
-      "artistKey": "another dancer",
-      "albumKey": "the plot",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-30",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Bartees Strange",
       "album": "Live on KEXP",
       "artistKey": "bartees strange",
       "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-30",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "freekind.",
-      "album": "What A Life",
-      "artistKey": "freekind",
-      "albumKey": "what a life",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -15122,114 +15162,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Jabu",
-      "album": "Severn Flood Plain / Where You Run To",
-      "artistKey": "jabu",
-      "albumKey": "severn flood plain where you run to",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-30",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Jeremiah Chiu",
-      "album": "Edge Conditions",
-      "artistKey": "jeremiah chiu",
-      "albumKey": "edge conditions",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-30",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Keath Ósk",
-      "album": "Foreword",
-      "artistKey": "keath osk",
-      "albumKey": "foreword",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-30",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Laurence Pike",
-      "album": "Possible Utopias for Jazz Quintet",
-      "artistKey": "laurence pike",
-      "albumKey": "possible utopias for jazz quintet",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-30",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Marla Kether",
-      "album": "Luso",
-      "artistKey": "marla kether",
-      "albumKey": "luso",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-30",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Philip Chernikov",
-      "album": "Room 1",
-      "artistKey": "philip chernikov",
-      "albumKey": "room 1",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-30",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Pixies",
       "album": "Brackish Boy / Punk Loop",
       "artistKey": "pixies",
@@ -15240,132 +15172,6 @@
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
           "publishedAt": "2026-11-30",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Wallace",
-      "album": "Secrets",
-      "artistKey": "wallace",
-      "albumKey": "secrets",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-30",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Amor Vincit Omnia",
-      "album": "Extended Babe",
-      "artistKey": "amor vincit omnia",
-      "albumKey": "extended babe",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-29",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Bel Cobain",
-      "album": "Mind Iz a Dancer (IZCO Remix)",
-      "artistKey": "bel cobain",
-      "albumKey": "mind iz a dancer izco remix",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-29",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "El Michels Affair & Clairo",
-      "album": "Lavender Buds b/w Nettle Leaves",
-      "artistKey": "el michels affair and clairo",
-      "albumKey": "lavender buds b w nettle leaves",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-29",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Kaktus Einarsson with John Grant",
-      "album": "Factoid Happiness",
-      "artistKey": "kaktus einarsson with john grant",
-      "albumKey": "factoid happiness",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-29",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Wednesday",
-      "album": "Bleeds",
-      "artistKey": "wednesday",
-      "albumKey": "bleeds",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-29",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Wyclef Jean, Yussef Dayes, Theo Croker, Yiyi Sanchez & Axel Tosca",
-      "album": "Q Theory - Quantum Leap, Vol. 2",
-      "artistKey": "wyclef jean yussef dayes theo croker yiyi sanchez and axel tosca",
-      "albumKey": "q theory quantum leap vol 2",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-29",
           "url": "https://www.kexp.org/playlist/"
         }
       ],

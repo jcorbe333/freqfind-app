@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:02:24.768Z",
+  "generatedAt": "2026-12-12T23:35:36.246Z",
   "items": [
     {
       "artist": "PISS",
@@ -187,31 +187,6 @@
         }
       ],
       "editorialWeight": 11,
-      "multiSourceBonus": 2,
-      "mentionCount": 2
-    },
-    {
-      "artist": "Harmony Index",
-      "album": "Lights On",
-      "artistKey": "harmony index",
-      "albumKey": "lights on",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-08",
-          "url": "https://www.kexp.org/playlist/"
-        },
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-03",
-          "url": "https://pitchfork.com/reviews/albums/harmony-index-lights-on/"
-        }
-      ],
-      "editorialWeight": 10,
       "multiSourceBonus": 2,
       "mentionCount": 2
     },
@@ -694,6 +669,24 @@
       ],
       "editorialWeight": 6,
       "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Silkworm",
+      "album": "Firewater (30th Anniversary Edition)",
+      "artistKey": "silkworm",
+      "albumKey": "firewater 30th anniversary edition",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-12",
+          "url": "https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -9607,24 +9600,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Lael Neale",
-      "album": "As Killers Do",
-      "artistKey": "lael neale",
-      "albumKey": "as killers do",
-      "sources": [
-        {
-          "sourceId": "the-quietus",
-          "sourceLabel": "The Quietus",
-          "weight": 4,
-          "publishedAt": "2026-12-02",
-          "url": "https://thequietus.com/quietus-reviews/lael-neale-as-killers-do-review/"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Anton Anishchanka",
       "album": "IMŠARA",
       "artistKey": "anton anishchanka",
@@ -13567,6 +13542,78 @@
       "mentionCount": 1
     },
     {
+      "artist": "Sarakiniko",
+      "album": "Pyrocène",
+      "artistKey": "sarakiniko",
+      "albumKey": "pyrocene",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-12",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Slowdive",
+      "album": "Live on KEXP",
+      "artistKey": "slowdive",
+      "albumKey": "live on kexp",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-12",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "The Sonics",
+      "album": "Live on KEXP",
+      "artistKey": "the sonics",
+      "albumKey": "live on kexp",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-12",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "The Watergirls",
+      "album": "The Whole of the Moon",
+      "artistKey": "the watergirls",
+      "albumKey": "the whole of the moon",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-12",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "22gsn",
       "album": "Blinker",
       "artistKey": "22gsn",
@@ -14129,6 +14176,24 @@
       "album": "Astro",
       "artistKey": "donato dozzy",
       "albumKey": "astro",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-08",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Harmony Index",
+      "album": "Lights On",
+      "artistKey": "harmony index",
+      "albumKey": "lights on",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -15115,42 +15180,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Small Shake",
-      "album": "Daisies",
-      "artistKey": "small shake",
-      "albumKey": "daisies",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-02",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Erasure",
-      "album": "Wings Of Love (Ladytron Remix)",
-      "artistKey": "erasure",
-      "albumKey": "wings of love ladytron remix",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Kings of Leon",
       "album": "Rose",
       "artistKey": "kings of leon",
@@ -15162,78 +15191,6 @@
           "weight": 3,
           "publishedAt": "2026-12-01",
           "url": "https://www.indieshuffle.com/kings-of-leon-rose"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Mt. Fog",
-      "album": "Troy",
-      "artistKey": "mt fog",
-      "albumKey": "troy",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Pond",
-      "album": "Live on KEXP",
-      "artistKey": "pond",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Speedy Ortiz",
-      "album": "Twerp Verse",
-      "artistKey": "speedy ortiz",
-      "albumKey": "twerp verse",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Washed Out",
-      "album": "Live on KEXP",
-      "artistKey": "washed out",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
         }
       ],
       "editorialWeight": 3,

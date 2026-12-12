@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:57:34.679Z",
+  "generatedAt": "2026-12-12T01:02:24.768Z",
   "items": [
     {
       "artist": "PISS",
@@ -30,6 +30,38 @@
         }
       ],
       "editorialWeight": 15,
+      "multiSourceBonus": 2,
+      "mentionCount": 3
+    },
+    {
+      "artist": "Kelela",
+      "album": "new avatar",
+      "artistKey": "kelela",
+      "albumKey": "new avatar",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        },
+        {
+          "sourceId": "stereogum-album-of-the-week",
+          "sourceLabel": "Stereogum Album of the Week",
+          "weight": 4,
+          "publishedAt": "2026-07-07",
+          "url": "https://stereogum.com/2504380/album-of-the-week-kelela-new-avatar/reviews/album-of-the-week/"
+        },
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2026-01-01",
+          "url": "https://theneedledrop.com/loved-list/2026/"
+        }
+      ],
+      "editorialWeight": 14,
       "multiSourceBonus": 2,
       "mentionCount": 3
     },
@@ -95,31 +127,6 @@
           "weight": 4,
           "publishedAt": "2026-07-24",
           "url": "https://daily.bandcamp.com/album-of-the-day/curio-curio-self-titled-review"
-        },
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2026-01-01",
-          "url": "https://theneedledrop.com/loved-list/2026/"
-        }
-      ],
-      "editorialWeight": 11,
-      "multiSourceBonus": 2,
-      "mentionCount": 2
-    },
-    {
-      "artist": "Kelela",
-      "album": "new avatar",
-      "artistKey": "kelela",
-      "albumKey": "new avatar",
-      "sources": [
-        {
-          "sourceId": "stereogum-album-of-the-week",
-          "sourceLabel": "Stereogum Album of the Week",
-          "weight": 4,
-          "publishedAt": "2026-07-07",
-          "url": "https://stereogum.com/2504380/album-of-the-week-kelela-new-avatar/reviews/album-of-the-week/"
         },
         {
           "sourceId": "needle-drop-loved-list",
@@ -384,6 +391,24 @@
       "mentionCount": 2
     },
     {
+      "artist": "Panda Bear",
+      "album": "pb band live 25 at power station",
+      "artistKey": "panda bear",
+      "albumKey": "pb band live 25 at power station",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-11",
+          "url": "https://pitchfork.com/reviews/albums/panda-bear-pb-band-live-25-at-power-station/"
+        }
+      ],
+      "editorialWeight": 6,
+      "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
       "artist": "Burial",
       "album": "Shy Occult / Laters EP",
       "artistKey": "burial",
@@ -460,6 +485,24 @@
       "album": "I Love My Computer",
       "artistKey": "ninajirachi",
       "albumKey": "i love my computer",
+      "sources": [
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2025-01-02",
+          "url": "https://theneedledrop.com/loved-list/2025/"
+        }
+      ],
+      "editorialWeight": 6,
+      "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Panda Bear",
+      "album": "Sinister Grift",
+      "artistKey": "panda bear",
+      "albumKey": "sinister grift",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -651,6 +694,60 @@
       ],
       "editorialWeight": 6,
       "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Cute Door",
+      "album": "Impossible Moose",
+      "artistKey": "cute door",
+      "albumKey": "impossible moose",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-11",
+          "url": "https://pitchfork.com/reviews/albums/cute-door-impossible-moose/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Lotti Tauber",
+      "album": "Concern and Simplicity Volume 1: Original Recordings, 1981–1986",
+      "artistKey": "lotti tauber",
+      "albumKey": "concern and simplicity volume 1 original recordings 1981 1986",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-11",
+          "url": "https://pitchfork.com/reviews/albums/lotti-tauber-concern-and-simplicity-volume-1-original-recordings-1981-1986/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Team Dresch",
+      "album": "Furthermore",
+      "artistKey": "team dresch",
+      "albumKey": "furthermore",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-11",
+          "url": "https://pitchfork.com/reviews/albums/team-dresch-furthermore/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -996,24 +1093,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Katie Dey",
-      "album": "universal will",
-      "artistKey": "katie dey",
-      "albumKey": "universal will",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-03",
-          "url": "https://pitchfork.com/reviews/albums/katie-dey-universal-will/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Lorenzo Senni",
       "album": "All Ages",
       "artistKey": "lorenzo senni",
@@ -1043,60 +1122,6 @@
           "weight": 5,
           "publishedAt": "2026-12-03",
           "url": "https://pitchfork.com/reviews/albums/stars-revenge-stars-revenge-ii/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Peter Gabriel",
-      "album": "o\\i",
-      "artistKey": "peter gabriel",
-      "albumKey": "o i",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-02",
-          "url": "https://pitchfork.com/reviews/albums/peter-gabriel-o-i/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Tay K",
-      "album": "MonstersUnderMyBed",
-      "artistKey": "tay k",
-      "albumKey": "monstersundermybed",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-02",
-          "url": "https://pitchfork.com/reviews/albums/tay-k-monstersundermybed/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Tra Phaidin",
-      "album": "Cloch ‘s Claí",
-      "artistKey": "tra phaidin",
-      "albumKey": "cloch s clai",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-02",
-          "url": "https://pitchfork.com/reviews/albums/tra-phaidin-cloch-s-clai/"
         }
       ],
       "editorialWeight": 5,
@@ -3016,24 +3041,6 @@
       "album": "Tranquilizer",
       "artistKey": "oneohtrix point never",
       "albumKey": "tranquilizer",
-      "sources": [
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2025-01-02",
-          "url": "https://theneedledrop.com/loved-list/2025/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Panda Bear",
-      "album": "Sinister Grift",
-      "artistKey": "panda bear",
-      "albumKey": "sinister grift",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -9330,6 +9337,60 @@
       "mentionCount": 1
     },
     {
+      "artist": "Bruce Gilbert",
+      "album": "London Orbital",
+      "artistKey": "bruce gilbert",
+      "albumKey": "london orbital",
+      "sources": [
+        {
+          "sourceId": "the-quietus",
+          "sourceLabel": "The Quietus",
+          "weight": 4,
+          "publishedAt": "2026-12-11",
+          "url": "https://thequietus.com/quietus-reviews/bruce-gilbert-london-orbital-review/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Justice",
+      "album": "Grand Theft Auto VI: Original Score",
+      "artistKey": "justice",
+      "albumKey": "grand theft auto vi original score",
+      "sources": [
+        {
+          "sourceId": "bandcamp-album-of-the-day",
+          "sourceLabel": "Bandcamp Album of the Day",
+          "weight": 4,
+          "publishedAt": "2026-12-11",
+          "url": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Tom Mudd",
+      "album": "Cord Collisions",
+      "artistKey": "tom mudd",
+      "albumKey": "cord collisions",
+      "sources": [
+        {
+          "sourceId": "the-quietus",
+          "sourceLabel": "The Quietus",
+          "weight": 4,
+          "publishedAt": "2026-12-11",
+          "url": "https://thequietus.com/quietus-reviews/tom-mudd-cord-collisions/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Power Chords",
       "album": "Power Chords",
       "artistKey": "power chords",
@@ -13506,6 +13567,348 @@
       "mentionCount": 1
     },
     {
+      "artist": "22gsn",
+      "album": "Blinker",
+      "artistKey": "22gsn",
+      "albumKey": "blinker",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Bliss Inc.",
+      "album": "Monday EP",
+      "artistKey": "bliss inc",
+      "albumKey": "monday ep",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Bruce",
+      "album": "Remixes - 3",
+      "artistKey": "bruce",
+      "albumKey": "remixes 3",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Bullion",
+      "album": "Nearly",
+      "artistKey": "bullion",
+      "albumKey": "nearly",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Clima",
+      "album": "Healing Patterns",
+      "artistKey": "clima",
+      "albumKey": "healing patterns",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Emily A. Sprague",
+      "album": "Cyano",
+      "artistKey": "emily a sprague",
+      "albumKey": "cyano",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Loidis",
+      "album": "From the Toolkit of Lovers",
+      "artistKey": "loidis",
+      "albumKey": "from the toolkit of lovers",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Ms Ray",
+      "album": "Melt",
+      "artistKey": "ms ray",
+      "albumKey": "melt",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "NairLess",
+      "album": "A Decade of Jams Pt. 3",
+      "artistKey": "nairless",
+      "albumKey": "a decade of jams pt 3",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Not Even Noticed",
+      "album": "Space Beyond Noise Remixes",
+      "artistKey": "not even noticed",
+      "albumKey": "space beyond noise remixes",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Popol Vuh",
+      "album": "The Great Ecstasy of Woodcarver Steiner",
+      "artistKey": "popol vuh",
+      "albumKey": "the great ecstasy of woodcarver steiner",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Puli & Apiento",
+      "album": "Paseo",
+      "artistKey": "puli and apiento",
+      "albumKey": "paseo",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Roza Terenzi",
+      "album": "RUST",
+      "artistKey": "roza terenzi",
+      "albumKey": "rust",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Shaki Tavi",
+      "album": "Minor Slip Remixes",
+      "artistKey": "shaki tavi",
+      "albumKey": "minor slip remixes",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Stones Taro",
+      "album": "Physics",
+      "artistKey": "stones taro",
+      "albumKey": "physics",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Thee Marloes",
+      "album": "Live on KEXP",
+      "artistKey": "thee marloes",
+      "albumKey": "live on kexp",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Tinkertoy",
+      "album": "Dubplate #15: Editing Our Connection",
+      "artistKey": "tinkertoy",
+      "albumKey": "dubplate 15 editing our connection",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Tristan Arp",
+      "album": "(Re)weave",
+      "artistKey": "tristan arp",
+      "albumKey": "re weave",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Zima Stulecia",
+      "album": "36.6 °C",
+      "artistKey": "zima stulecia",
+      "albumKey": "36 6 c",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-11",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Busta Rhymes & J Dilla feat. D’Angelo",
       "album": "DILLAGENCE II",
       "artistKey": "busta rhymes and j dilla feat dangelo",
@@ -13852,42 +14255,6 @@
       "album": "108",
       "artistKey": "nathan melja",
       "albumKey": "108",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-08",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Not Even Noticed",
-      "album": "Space Beyond Noise Remixes",
-      "artistKey": "not even noticed",
-      "albumKey": "space beyond noise remixes",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-08",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Roza Terenzi",
-      "album": "RUST",
-      "artistKey": "roza terenzi",
-      "albumKey": "rust",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -14766,172 +15133,10 @@
       "mentionCount": 1
     },
     {
-      "artist": "Artefacto",
-      "album": "Synthesis",
-      "artistKey": "artefacto",
-      "albumKey": "synthesis",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Asa Tate",
-      "album": "Feel So Good EP",
-      "artistKey": "asa tate",
-      "albumKey": "feel so good ep",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Balvanera",
-      "album": "Hasta Tocar el Fondo Vacío del Lenguaje",
-      "artistKey": "balvanera",
-      "albumKey": "hasta tocar el fondo vacio del lenguaje",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "e",
-      "album": "World Dirge",
-      "artistKey": "e",
-      "albumKey": "world dirge",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Erasure",
       "album": "Wings Of Love (Ladytron Remix)",
       "artistKey": "erasure",
       "albumKey": "wings of love ladytron remix",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Eternal Love",
-      "album": "Heat Motel",
-      "artistKey": "eternal love",
-      "albumKey": "heat motel",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Factory Floor",
-      "album": "One Trip",
-      "artistKey": "factory floor",
-      "albumKey": "one trip",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Girls Chat Room",
-      "album": "Get Back 2 Me EP",
-      "artistKey": "girls chat room",
-      "albumKey": "get back 2 me ep",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Glowing Glisses",
-      "album": "Fabric Presents Palms Trax",
-      "artistKey": "glowing glisses",
-      "albumKey": "fabric presents palms trax",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Jon Beige",
-      "album": "Afterimage",
-      "artistKey": "jon beige",
-      "albumKey": "afterimage",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -14964,60 +15169,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Liz Harris",
-      "album": "Music For Two Films About Water",
-      "artistKey": "liz harris",
-      "albumKey": "music for two films about water",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Loidis",
-      "album": "From the Toolkit of Lovers",
-      "artistKey": "loidis",
-      "albumKey": "from the toolkit of lovers",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Matangi Quartet",
-      "album": "Maestro Morricone",
-      "artistKey": "matangi quartet",
-      "albumKey": "maestro morricone",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Mt. Fog",
       "album": "Troy",
       "artistKey": "mt fog",
@@ -15036,46 +15187,10 @@
       "mentionCount": 1
     },
     {
-      "artist": "Pearson Sound & Marie Davidson",
-      "album": "Heat",
-      "artistKey": "pearson sound and marie davidson",
-      "albumKey": "heat",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Pond",
       "album": "Live on KEXP",
       "artistKey": "pond",
       "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Sexo y Fantasia",
-      "album": "Trabajando el Flex",
-      "artistKey": "sexo y fantasia",
-      "albumKey": "trabajando el flex",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -15118,60 +15233,6 @@
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
           "publishedAt": "2026-12-01",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Bartees Strange",
-      "album": "Live on KEXP",
-      "artistKey": "bartees strange",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-30",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Ghostpoet",
-      "album": "Live on KEXP",
-      "artistKey": "ghostpoet",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-30",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Pixies",
-      "album": "Brackish Boy / Punk Loop",
-      "artistKey": "pixies",
-      "albumKey": "brackish boy punk loop",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-11-30",
           "url": "https://www.kexp.org/playlist/"
         }
       ],
@@ -15659,24 +15720,6 @@
           "weight": 3,
           "publishedAt": "2026-08-01",
           "url": "https://www.indieshuffle.com/sofi-tukker-barthelona"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Balming Tiger",
-      "album": "Oui",
-      "artistKey": "balming tiger",
-      "albumKey": "oui",
-      "sources": [
-        {
-          "sourceId": "indieshuffle",
-          "sourceLabel": "IndieShuffle",
-          "weight": 3,
-          "publishedAt": "2026-07-28",
-          "url": "https://www.indieshuffle.com/balming-tiger-oui"
         }
       ],
       "editorialWeight": 3,

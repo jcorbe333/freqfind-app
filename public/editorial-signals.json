@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:23:42.363Z",
+  "generatedAt": "2026-12-15T04:20:19.800Z",
   "items": [
     {
       "artist": "PISS",
@@ -64,6 +64,31 @@
       "editorialWeight": 14,
       "multiSourceBonus": 2,
       "mentionCount": 3
+    },
+    {
+      "artist": "Tyondai Braxton",
+      "album": "Splayed Werks",
+      "artistKey": "tyondai braxton",
+      "albumKey": "splayed werks",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-14",
+          "url": "https://pitchfork.com/reviews/albums/tyondai-braxton-splayed-werks/"
+        },
+        {
+          "sourceId": "bandcamp-album-of-the-day",
+          "sourceLabel": "Bandcamp Album of the Day",
+          "weight": 4,
+          "publishedAt": "2026-08-20",
+          "url": "https://daily.bandcamp.com/album-of-the-day/tyondai-braxton-splayed-werks-review"
+        }
+      ],
+      "editorialWeight": 11,
+      "multiSourceBonus": 2,
+      "mentionCount": 2
     },
     {
       "artist": "Cameron Winter",
@@ -341,6 +366,31 @@
       "mentionCount": 2
     },
     {
+      "artist": "Justice",
+      "album": "Grand Theft Auto VI: Original Score",
+      "artistKey": "justice",
+      "albumKey": "grand theft auto vi original score",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-15",
+          "url": "https://www.kexp.org/playlist/"
+        },
+        {
+          "sourceId": "bandcamp-album-of-the-day",
+          "sourceLabel": "Bandcamp Album of the Day",
+          "weight": 4,
+          "publishedAt": "2026-12-11",
+          "url": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review"
+        }
+      ],
+      "editorialWeight": 9,
+      "multiSourceBonus": 2,
+      "mentionCount": 2
+    },
+    {
       "artist": "June McDoom",
       "album": "Follow The Light",
       "artistKey": "june mcdoom",
@@ -431,6 +481,24 @@
           "weight": 5,
           "publishedAt": "2026-12-05",
           "url": "https://pitchfork.com/reviews/albums/various-artists-grand-theft-auto-vi-the-album-deluxe-edition/"
+        }
+      ],
+      "editorialWeight": 6,
+      "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Standing on the Corner",
+      "album": "Standing on the Corner \"II\"",
+      "artistKey": "standing on the corner",
+      "albumKey": "standing on the corner ii",
+      "sources": [
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2026-01-01",
+          "url": "https://theneedledrop.com/loved-list/2026/"
         }
       ],
       "editorialWeight": 6,
@@ -669,6 +737,60 @@
       ],
       "editorialWeight": 6,
       "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Able Baker",
+      "album": "Able Baker",
+      "artistKey": "able baker",
+      "albumKey": "able baker",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-14",
+          "url": "https://pitchfork.com/reviews/albums/able-baker-able-baker/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Lucy Cooper B Handy",
+      "album": "CITIZEN’S ARREST",
+      "artistKey": "lucy cooper b handy",
+      "albumKey": "citizens arrest",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-14",
+          "url": "https://pitchfork.com/reviews/albums/lucy-cooper-b-handy-citizens-arrest/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Yendry",
+      "album": "Como agua",
+      "artistKey": "yendry",
+      "albumKey": "como agua",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-14",
+          "url": "https://pitchfork.com/reviews/albums/yendry-como-agua/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -1032,60 +1154,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "2nd Grade",
-      "album": "Girls and Boys",
-      "artistKey": "2nd grade",
-      "albumKey": "girls and boys",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-04",
-          "url": "https://pitchfork.com/reviews/albums/2nd-grade-girls-and-boys/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Eterna",
-      "album": "Push",
-      "artistKey": "eterna",
-      "albumKey": "push",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-04",
-          "url": "https://pitchfork.com/reviews/albums/eterna-push/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Serpentwithfeet",
-      "album": "sentinel EP",
-      "artistKey": "serpentwithfeet",
-      "albumKey": "sentinel ep",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-04",
-          "url": "https://pitchfork.com/reviews/albums/serpentwithfeet-sentinel-ep/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Slayyyter Worst Man In America",
       "album": "wor$t man in america",
       "artistKey": "slayyyter worst man in america",
@@ -1097,24 +1165,6 @@
           "weight": 5,
           "publishedAt": "2026-12-04",
           "url": "https://pitchfork.com/reviews/albums/slayyyter-worst-man-in-america/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Stars Revenge",
-      "album": "Star’s Revenge II",
-      "artistKey": "stars revenge",
-      "albumKey": "stars revenge ii",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-03",
-          "url": "https://pitchfork.com/reviews/albums/stars-revenge-stars-revenge-ii/"
         }
       ],
       "editorialWeight": 5,
@@ -2044,24 +2094,6 @@
       "album": "Spontaneous Music Live",
       "artistKey": "sml",
       "albumKey": "spontaneous music live",
-      "sources": [
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2026-01-01",
-          "url": "https://theneedledrop.com/loved-list/2026/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Standing on the Corner",
-      "album": "Standing on the Corner \"II\"",
-      "artistKey": "standing on the corner",
-      "albumKey": "standing on the corner ii",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -9330,6 +9362,42 @@
       "mentionCount": 1
     },
     {
+      "artist": "Oren Ambarchi",
+      "album": "Prophetic Perfect Tense",
+      "artistKey": "oren ambarchi",
+      "albumKey": "prophetic perfect tense",
+      "sources": [
+        {
+          "sourceId": "the-quietus",
+          "sourceLabel": "The Quietus",
+          "weight": 4,
+          "publishedAt": "2026-12-14",
+          "url": "https://thequietus.com/quietus-reviews/oren-ambarchi-prophetic-perfect-tense-review/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Standing on the Corner",
+      "album": "II",
+      "artistKey": "standing on the corner",
+      "albumKey": "ii",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
       "artist": "Bruce Gilbert",
       "album": "London Orbital",
       "artistKey": "bruce gilbert",
@@ -9341,24 +9409,6 @@
           "weight": 4,
           "publishedAt": "2026-12-11",
           "url": "https://thequietus.com/quietus-reviews/bruce-gilbert-london-orbital-review/"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Justice",
-      "album": "Grand Theft Auto VI: Original Score",
-      "artistKey": "justice",
-      "albumKey": "grand theft auto vi original score",
-      "sources": [
-        {
-          "sourceId": "bandcamp-album-of-the-day",
-          "sourceLabel": "Bandcamp Album of the Day",
-          "weight": 4,
-          "publishedAt": "2026-12-11",
-          "url": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review"
         }
       ],
       "editorialWeight": 4,
@@ -10907,24 +10957,6 @@
           "weight": 4,
           "publishedAt": "2026-08-21",
           "url": "https://daily.bandcamp.com/album-of-the-day/ok-cowgirl-rhinestone-cowgirl-review"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Tyondai Braxton",
-      "album": "Splayed Werks",
-      "artistKey": "tyondai braxton",
-      "albumKey": "splayed werks",
-      "sources": [
-        {
-          "sourceId": "bandcamp-album-of-the-day",
-          "sourceLabel": "Bandcamp Album of the Day",
-          "weight": 4,
-          "publishedAt": "2026-08-20",
-          "url": "https://daily.bandcamp.com/album-of-the-day/tyondai-braxton-splayed-werks-review"
         }
       ],
       "editorialWeight": 4,
@@ -13542,10 +13574,460 @@
       "mentionCount": 1
     },
     {
+      "artist": "Atlas Sound",
+      "album": "Thanatos",
+      "artistKey": "atlas sound",
+      "albumKey": "thanatos",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-15",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Kruder & Dorfmeister",
+      "album": "Play With Me",
+      "artistKey": "kruder and dorfmeister",
+      "albumKey": "play with me",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-15",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Asa Tone",
+      "album": "Mutualkind",
+      "artistKey": "asa tone",
+      "albumKey": "mutualkind",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "AySay",
+      "album": "Mal",
+      "artistKey": "aysay",
+      "albumKey": "mal",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Craig Bratley",
+      "album": "Return to Bass",
+      "artistKey": "craig bratley",
+      "albumKey": "return to bass",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Curtis Harding",
+      "album": "Face Your Fear",
+      "artistKey": "curtis harding",
+      "albumKey": "face your fear",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Dolly Babe feat. Megan Thee Stallion",
+      "album": "Pink Blush (remix)",
+      "artistKey": "dolly babe feat megan thee stallion",
+      "albumKey": "pink blush remix",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Ella Thompson",
+      "album": "Triumph & Sadness",
+      "artistKey": "ella thompson",
+      "albumKey": "triumph and sadness",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Erasure",
+      "album": "Wings Of Love (Ladytron Remix)",
+      "artistKey": "erasure",
+      "albumKey": "wings of love ladytron remix",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "freekind.",
+      "album": "What A Life",
+      "artistKey": "freekind",
+      "albumKey": "what a life",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Frunk29",
+      "album": "Greyneck",
+      "artistKey": "frunk29",
+      "albumKey": "greyneck",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Heartworms",
+      "album": "The Window",
+      "artistKey": "heartworms",
+      "albumKey": "the window",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "JFDR",
+      "album": "Lachrimae",
+      "artistKey": "jfdr",
+      "albumKey": "lachrimae",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Kazdoura",
+      "album": "Markab",
+      "artistKey": "kazdoura",
+      "albumKey": "markab",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Lowly",
+      "album": "Softy",
+      "artistKey": "lowly",
+      "albumKey": "softy",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Margaux Gazur",
+      "album": "Over There",
+      "artistKey": "margaux gazur",
+      "albumKey": "over there",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Moses Yoofee Trio",
+      "album": "Chasing Light",
+      "artistKey": "moses yoofee trio",
+      "albumKey": "chasing light",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Nina Simone",
+      "album": "Verve Remixed // Nina Simone",
+      "artistKey": "nina simone",
+      "albumKey": "verve remixed nina simone",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Pixies",
+      "album": "Go Man Go / Dig for Fire (Albini version)",
+      "artistKey": "pixies",
+      "albumKey": "go man go dig for fire albini version",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Tears of Nature",
+      "album": "What Do You Mean by Obsolete?",
+      "artistKey": "tears of nature",
+      "albumKey": "what do you mean by obsolete",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "The Leaf Library",
+      "album": "After The Rain, Strange Seeds",
+      "artistKey": "the leaf library",
+      "albumKey": "after the rain strange seeds",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "The Molotovs",
+      "album": "Wasted on Youth",
+      "artistKey": "the molotovs",
+      "albumKey": "wasted on youth",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Yuna",
+      "album": "Senjata",
+      "artistKey": "yuna",
+      "albumKey": "senjata",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Zouratié Koné & The Astral Synth Transmitters",
+      "album": "Zodu Were",
+      "artistKey": "zouratie kone and the astral synth transmitters",
+      "albumKey": "zodu were",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-14",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Benny Sings",
       "album": "22 Durnham Dew",
       "artistKey": "benny sings",
       "albumKey": "22 durnham dew",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-13",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Brimheim",
+      "album": "Fables",
+      "artistKey": "brimheim",
+      "albumKey": "fables",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -13600,6 +14082,24 @@
       "album": "Chopping Mountain",
       "artistKey": "ibibio sound machine",
       "albumKey": "chopping mountain",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-13",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Isla Callister",
+      "album": "myr grian",
+      "artistKey": "isla callister",
+      "albumKey": "myr grian",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -14190,24 +14690,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Atlas Sound",
-      "album": "Thanatos",
-      "artistKey": "atlas sound",
-      "albumKey": "thanatos",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-08",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Avalon Emerson & The Charm",
       "album": "Written Into Changes",
       "artistKey": "avalon emerson and the charm",
@@ -14658,24 +15140,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Kazdoura",
-      "album": "Markab",
-      "artistKey": "kazdoura",
-      "albumKey": "markab",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-07",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Agnes Obel",
       "album": "The Meaning of Flowers",
       "artistKey": "agnes obel",
@@ -14716,24 +15180,6 @@
       "album": "The Sword and the Scepter",
       "artistKey": "gudsforladt",
       "albumKey": "the sword and the scepter",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-06",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Lowly",
-      "album": "Softy",
-      "artistKey": "lowly",
-      "albumKey": "softy",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -14874,24 +15320,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Alabama Shakes",
-      "album": "I Must Be Dreaming",
-      "artistKey": "alabama shakes",
-      "albumKey": "i must be dreaming",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-04",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Dolours",
       "album": "Parade",
       "artistKey": "dolours",
@@ -14928,78 +15356,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Meshell Ndegeocello, DESTIN CONRAD & Moses Sumney",
-      "album": "Synonym",
-      "artistKey": "meshell ndegeocello destin conrad and moses sumney",
-      "albumKey": "synonym",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-04",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Nubya Garcia feat. Richie",
-      "album": "Set It Free (musclecars Remix)",
-      "artistKey": "nubya garcia feat richie",
-      "albumKey": "set it free musclecars remix",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-04",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "hazy waters",
-      "album": "blue",
-      "artistKey": "hazy waters",
-      "albumKey": "blue",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-03",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Jim White",
-      "album": "Live on KEXP",
-      "artistKey": "jim white",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-03",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "LJM.",
       "album": "Kingdom",
       "artistKey": "ljm",
@@ -15011,60 +15367,6 @@
           "weight": 3,
           "publishedAt": "2026-12-03",
           "url": "https://www.indieshuffle.com/ljm-kingdom"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Pixies",
-      "album": "Go Man Go / Dig for Fire (Albini version)",
-      "artistKey": "pixies",
-      "albumKey": "go man go dig for fire albini version",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-03",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Sera Cahoone & Dean Johnson",
-      "album": "Problem with It",
-      "artistKey": "sera cahoone and dean johnson",
-      "albumKey": "problem with it",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-03",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "The Hold Steady",
-      "album": "Live on KEXP",
-      "artistKey": "the hold steady",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-03",
-          "url": "https://www.kexp.org/playlist/"
         }
       ],
       "editorialWeight": 3,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:22:53.407Z",
+  "generatedAt": "2026-12-16T18:35:18.457Z",
   "items": [
     {
       "artist": "Kelela",
@@ -32,6 +32,31 @@
       "editorialWeight": 14,
       "multiSourceBonus": 2,
       "mentionCount": 3
+    },
+    {
+      "artist": "Vanishing Twin",
+      "album": "Archives",
+      "artistKey": "vanishing twin",
+      "albumKey": "archives",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-16",
+          "url": "https://pitchfork.com/reviews/albums/vanishing-twin-archives/"
+        },
+        {
+          "sourceId": "bandcamp-album-of-the-day",
+          "sourceLabel": "Bandcamp Album of the Day",
+          "weight": 4,
+          "publishedAt": "2026-09-09",
+          "url": "https://daily.bandcamp.com/album-of-the-day/vanishing-twin-archives-review"
+        }
+      ],
+      "editorialWeight": 11,
+      "multiSourceBonus": 2,
+      "mentionCount": 2
     },
     {
       "artist": "Tyondai Braxton",
@@ -409,6 +434,31 @@
       "mentionCount": 2
     },
     {
+      "artist": "Westside Cowboy",
+      "album": "It Goes On",
+      "artistKey": "westside cowboy",
+      "albumKey": "it goes on",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-16",
+          "url": "https://www.kexp.org/playlist/"
+        },
+        {
+          "sourceId": "stereogum-album-of-the-week",
+          "sourceLabel": "Stereogum Album of the Week",
+          "weight": 4,
+          "publishedAt": "2026-08-18",
+          "url": "https://stereogum.com/2508517/album-of-the-week-westside-cowboy-it-goes-on/reviews/album-of-the-week/"
+        }
+      ],
+      "editorialWeight": 9,
+      "multiSourceBonus": 2,
+      "mentionCount": 2
+    },
+    {
       "artist": "Justice",
       "album": "Grand Theft Auto VI: Original Score",
       "artistKey": "justice",
@@ -427,31 +477,6 @@
           "weight": 4,
           "publishedAt": "2026-12-11",
           "url": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review"
-        }
-      ],
-      "editorialWeight": 9,
-      "multiSourceBonus": 2,
-      "mentionCount": 2
-    },
-    {
-      "artist": "Westside Cowboy",
-      "album": "It Goes On",
-      "artistKey": "westside cowboy",
-      "albumKey": "it goes on",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-15",
-          "url": "https://www.kexp.org/playlist/"
-        },
-        {
-          "sourceId": "stereogum-album-of-the-week",
-          "sourceLabel": "Stereogum Album of the Week",
-          "weight": 4,
-          "publishedAt": "2026-08-18",
-          "url": "https://stereogum.com/2508517/album-of-the-week-westside-cowboy-it-goes-on/reviews/album-of-the-week/"
         }
       ],
       "editorialWeight": 9,
@@ -805,6 +830,42 @@
       ],
       "editorialWeight": 6,
       "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Don Toliver",
+      "album": "NITROUS",
+      "artistKey": "don toliver",
+      "albumKey": "nitrous",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-16",
+          "url": "https://pitchfork.com/reviews/albums/don-toliver-nitrous/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Lene 3000",
+      "album": "Greatest swamp hits",
+      "artistKey": "lene 3000",
+      "albumKey": "greatest swamp hits",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-16",
+          "url": "https://pitchfork.com/reviews/albums/lene-3000-greatest-swamp-hits/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -1168,24 +1229,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Amil Raja",
-      "album": "ephemera",
-      "artistKey": "amil raja",
-      "albumKey": "ephemera",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-07",
-          "url": "https://pitchfork.com/reviews/albums/amil-raja-ephemera/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Damon Locks D Composed",
       "album": "Dawning",
       "artistKey": "damon locks d composed",
@@ -1197,42 +1240,6 @@
           "weight": 5,
           "publishedAt": "2026-12-07",
           "url": "https://pitchfork.com/reviews/albums/damon-locks-d-composed-dawning/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Introspekt",
-      "album": "Mutant Transmissions EP",
-      "artistKey": "introspekt",
-      "albumKey": "mutant transmissions ep",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-07",
-          "url": "https://pitchfork.com/reviews/albums/introspekt-mutant-transmissions-ep/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "The Cindys",
-      "album": "Love Century",
-      "artistKey": "the cindys",
-      "albumKey": "love century",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-07",
-          "url": "https://pitchfork.com/reviews/albums/the-cindys-love-century/"
         }
       ],
       "editorialWeight": 5,
@@ -9412,6 +9419,24 @@
       "mentionCount": 1
     },
     {
+      "artist": "Lime Garden",
+      "album": "Maybe Not Tonight",
+      "artistKey": "lime garden",
+      "albumKey": "maybe not tonight",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-16",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
       "artist": "Phoebe Bridgers",
       "album": "Lost Weekend",
       "artistKey": "phoebe bridgers",
@@ -9805,6 +9830,24 @@
       ],
       "editorialWeight": 4,
       "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Lime Garden",
+      "album": "Moving Target",
+      "artistKey": "lime garden",
+      "albumKey": "moving target",
+      "sources": [
+        {
+          "sourceId": "indieshuffle",
+          "sourceLabel": "IndieShuffle",
+          "weight": 3,
+          "publishedAt": "2026-11-24",
+          "url": "https://www.indieshuffle.com/lime-garden-moving-target"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 1,
       "mentionCount": 1
     },
     {
@@ -10791,24 +10834,6 @@
           "weight": 4,
           "publishedAt": "2026-09-10",
           "url": "https://daily.bandcamp.com/album-of-the-day/nate-mercereau-fantastic-thoughts-review"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Vanishing Twin",
-      "album": "Archives",
-      "artistKey": "vanishing twin",
-      "albumKey": "archives",
-      "sources": [
-        {
-          "sourceId": "bandcamp-album-of-the-day",
-          "sourceLabel": "Bandcamp Album of the Day",
-          "weight": 4,
-          "publishedAt": "2026-09-09",
-          "url": "https://daily.bandcamp.com/album-of-the-day/vanishing-twin-archives-review"
         }
       ],
       "editorialWeight": 4,
@@ -13624,6 +13649,42 @@
       "mentionCount": 1
     },
     {
+      "artist": "Gus Englehorn",
+      "album": "The Broken Balladeer",
+      "artistKey": "gus englehorn",
+      "albumKey": "the broken balladeer",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-16",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "U2",
+      "album": "Carnaval de Luz",
+      "artistKey": "u2",
+      "albumKey": "carnaval de luz",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-16",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Antonio Russek",
       "album": "A La Altura: Visionary Mexican Music 1977-1999",
       "artistKey": "antonio russek",
@@ -15622,24 +15683,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "U-Men",
-      "album": "U-Men",
-      "artistKey": "u men",
-      "albumKey": "u men",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-06",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Wyclef Jean, Robert Glasper, Godwin Louis & Patrick Pelissier",
       "album": "Q Theory - Quantum Leap, Vol. 2",
       "artistKey": "wyclef jean robert glasper godwin louis and patrick pelissier",
@@ -15705,24 +15748,6 @@
           "weight": 3,
           "publishedAt": "2026-11-27",
           "url": "https://www.indieshuffle.com/mark-william-lewis-tomorrow-is-perfect"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Lime Garden",
-      "album": "Moving Target",
-      "artistKey": "lime garden",
-      "albumKey": "moving target",
-      "sources": [
-        {
-          "sourceId": "indieshuffle",
-          "sourceLabel": "IndieShuffle",
-          "weight": 3,
-          "publishedAt": "2026-11-24",
-          "url": "https://www.indieshuffle.com/lime-garden-moving-target"
         }
       ],
       "editorialWeight": 3,

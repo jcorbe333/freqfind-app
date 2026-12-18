@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:35:18.457Z",
+  "generatedAt": "2026-12-18T14:36:05.743Z",
   "items": [
     {
       "artist": "Kelela",
@@ -284,31 +284,6 @@
       "mentionCount": 2
     },
     {
-      "artist": "Tinashe",
-      "album": "Popstar",
-      "artistKey": "tinashe",
-      "albumKey": "popstar",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-06",
-          "url": "https://www.kexp.org/playlist/"
-        },
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2026-01-01",
-          "url": "https://theneedledrop.com/loved-list/2026/"
-        }
-      ],
-      "editorialWeight": 10,
-      "multiSourceBonus": 2,
-      "mentionCount": 2
-    },
-    {
       "artist": "Josh Johnson",
       "album": "Animative",
       "artistKey": "josh johnson",
@@ -545,24 +520,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Ninajirachi",
-      "album": "I Love My Computer, All My Friends Are Inside It",
-      "artistKey": "ninajirachi",
-      "albumKey": "i love my computer all my friends are inside it",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-08",
-          "url": "https://pitchfork.com/reviews/albums/ninajirachi-i-love-my-computer-all-my-friends-are-inside-it/"
-        }
-      ],
-      "editorialWeight": 6,
-      "multiSourceBonus": 1,
-      "mentionCount": 1
-    },
-    {
       "artist": "Standing on the Corner",
       "album": "Standing on the Corner \"II\"",
       "artistKey": "standing on the corner",
@@ -585,24 +542,6 @@
       "album": "Heavy Metal (2024)",
       "artistKey": "cameron winter",
       "albumKey": "heavy metal 2024",
-      "sources": [
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2025-01-02",
-          "url": "https://theneedledrop.com/loved-list/2025/"
-        }
-      ],
-      "editorialWeight": 6,
-      "multiSourceBonus": 1,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Ninajirachi",
-      "album": "I Love My Computer",
-      "artistKey": "ninajirachi",
-      "albumKey": "i love my computer",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -682,24 +621,6 @@
           "weight": 5,
           "publishedAt": "2024-01-01",
           "url": "https://theneedledrop.com/loved-list/2024/"
-        }
-      ],
-      "editorialWeight": 6,
-      "multiSourceBonus": 1,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Tinashe",
-      "album": "BB/ANG3L",
-      "artistKey": "tinashe",
-      "albumKey": "bb ang3l",
-      "sources": [
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2023-01-01",
-          "url": "https://theneedledrop.com/loved-list/2023/"
         }
       ],
       "editorialWeight": 6,
@@ -830,6 +751,114 @@
       ],
       "editorialWeight": 6,
       "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Cameron Winter Dave Harrington",
+      "album": "Heavy Metal Redux",
+      "artistKey": "cameron winter dave harrington",
+      "albumKey": "heavy metal redux",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-18",
+          "url": "https://pitchfork.com/reviews/albums/cameron-winter-dave-harrington-heavy-metal-redux/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Joyce Wrice",
+      "album": "MACHIKO",
+      "artistKey": "joyce wrice",
+      "albumKey": "machiko",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-18",
+          "url": "https://pitchfork.com/reviews/albums/joyce-wrice-machiko/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Nowhere Else To Be",
+      "album": "nowhere else to be",
+      "artistKey": "nowhere else to be",
+      "albumKey": "nowhere else to be",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-18",
+          "url": "https://pitchfork.com/reviews/albums/nowhere-else-to-be-nowhere-else-to-be/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Superfan",
+      "album": "My Piledriver Heart",
+      "artistKey": "superfan",
+      "albumKey": "my piledriver heart",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-17",
+          "url": "https://pitchfork.com/reviews/albums/superfan-my-piledriver-heart/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Ween",
+      "album": "Boognish Provides",
+      "artistKey": "ween",
+      "albumKey": "boognish provides",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-17",
+          "url": "https://pitchfork.com/reviews/albums/ween-boognish-provides/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Yuma Koda",
+      "album": "Amid Kinos",
+      "artistKey": "yuma koda",
+      "albumKey": "amid kinos",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-17",
+          "url": "https://pitchfork.com/reviews/albums/yuma-koda-amid-kinos/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -1175,42 +1204,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Belly Gang Kushington",
-      "album": "GOOD DOPE SELL ITSELF",
-      "artistKey": "belly gang kushington",
-      "albumKey": "good dope sell itself",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-08",
-          "url": "https://pitchfork.com/reviews/albums/belly-gang-kushington-good-dope-sell-itself/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Rockie Rode",
-      "album": "Babylon",
-      "artistKey": "rockie rode",
-      "albumKey": "babylon",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-08",
-          "url": "https://pitchfork.com/reviews/albums/rockie-rode-babylon/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Various Artists",
       "album": "TELLUS: The Audio Cassette Magazine, Vol. 1",
       "artistKey": "various artists",
@@ -1226,24 +1219,6 @@
       ],
       "editorialWeight": 5,
       "multiSourceBonus": 1,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Damon Locks D Composed",
-      "album": "Dawning",
-      "artistKey": "damon locks d composed",
-      "albumKey": "dawning",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-07",
-          "url": "https://pitchfork.com/reviews/albums/damon-locks-d-composed-dawning/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -2273,6 +2248,24 @@
       "mentionCount": 1
     },
     {
+      "artist": "Tinashe",
+      "album": "Popstar",
+      "artistKey": "tinashe",
+      "albumKey": "popstar",
+      "sources": [
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2026-01-01",
+          "url": "https://theneedledrop.com/loved-list/2026/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Twisted Teens",
       "album": "Florida Water Blues",
       "artistKey": "twisted teens",
@@ -3105,6 +3098,24 @@
       "album": "The Sword & the Soaring",
       "artistKey": "navy blue",
       "albumKey": "the sword and the soaring",
+      "sources": [
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2025-01-02",
+          "url": "https://theneedledrop.com/loved-list/2025/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Ninajirachi",
+      "album": "I Love My Computer",
+      "artistKey": "ninajirachi",
+      "albumKey": "i love my computer",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -5409,6 +5420,24 @@
       "album": "Everything Harmony",
       "artistKey": "the lemon twigs",
       "albumKey": "everything harmony",
+      "sources": [
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2023-01-01",
+          "url": "https://theneedledrop.com/loved-list/2023/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Tinashe",
+      "album": "BB/ANG3L",
+      "artistKey": "tinashe",
+      "albumKey": "bb ang3l",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -9419,6 +9448,60 @@
       "mentionCount": 1
     },
     {
+      "artist": "On Fillmore",
+      "album": "Inferno",
+      "artistKey": "on fillmore",
+      "albumKey": "inferno",
+      "sources": [
+        {
+          "sourceId": "the-quietus",
+          "sourceLabel": "The Quietus",
+          "weight": 4,
+          "publishedAt": "2026-12-18",
+          "url": "https://thequietus.com/quietus-reviews/on-fillmore-inferno-review/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Mayo Thompson",
+      "album": "Quiet Days in Cliché",
+      "artistKey": "mayo thompson",
+      "albumKey": "quiet days in cliche",
+      "sources": [
+        {
+          "sourceId": "the-quietus",
+          "sourceLabel": "The Quietus",
+          "weight": 4,
+          "publishedAt": "2026-12-17",
+          "url": "https://thequietus.com/quietus-reviews/mayo-thompson-quiet-days-in-cliche-review/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "NikNak",
+      "album": "Azul",
+      "artistKey": "niknak",
+      "albumKey": "azul",
+      "sources": [
+        {
+          "sourceId": "the-quietus",
+          "sourceLabel": "The Quietus",
+          "weight": 4,
+          "publishedAt": "2026-12-17",
+          "url": "https://thequietus.com/quietus-reviews/niknak-azul/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Lime Garden",
       "album": "Maybe Not Tonight",
       "artistKey": "lime garden",
@@ -9700,24 +9783,6 @@
           "weight": 4,
           "publishedAt": "2026-12-07",
           "url": "https://thequietus.com/quietus-reviews/la-tene-melnetta-tardive/"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Crys Cole",
-      "album": "Testing The Waters",
-      "artistKey": "crys cole",
-      "albumKey": "testing the waters",
-      "sources": [
-        {
-          "sourceId": "the-quietus",
-          "sourceLabel": "The Quietus",
-          "weight": 4,
-          "publishedAt": "2026-12-04",
-          "url": "https://thequietus.com/quietus-reviews/crys-cole-testing-the-waters-review/"
         }
       ],
       "editorialWeight": 4,
@@ -13649,6 +13714,312 @@
       "mentionCount": 1
     },
     {
+      "artist": "BALTHVS",
+      "album": "Manifest",
+      "artistKey": "balthvs",
+      "albumKey": "manifest",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-18",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "BCee & Makoto",
+      "album": "Head Above The Water / The Light We Found",
+      "artistKey": "bcee and makoto",
+      "albumKey": "head above the water the light we found",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-18",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "DJ BORING & Miso Extra",
+      "album": "Waste Another Day",
+      "artistKey": "dj boring and miso extra",
+      "albumKey": "waste another day",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-18",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "FiFi Zhang & Dazegxd",
+      "album": "FLEETING HEARTS: REBIRTH",
+      "artistKey": "fifi zhang and dazegxd",
+      "albumKey": "fleeting hearts rebirth",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-18",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "gyrofield",
+      "album": "Great Jobs",
+      "artistKey": "gyrofield",
+      "albumKey": "great jobs",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-18",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "JIALING & Seimei",
+      "album": "Test Tone / Dual Circuit",
+      "artistKey": "jialing and seimei",
+      "albumKey": "test tone dual circuit",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-18",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Jianbo",
+      "album": "Blinder",
+      "artistKey": "jianbo",
+      "albumKey": "blinder",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-18",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Jianbo",
+      "album": "Rainman",
+      "artistKey": "jianbo",
+      "albumKey": "rainman",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-18",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Jianbo",
+      "album": "VAT",
+      "artistKey": "jianbo",
+      "albumKey": "vat",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-18",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Kamui Wada",
+      "album": "KAMUI WADA IS IN THE HOUSE",
+      "artistKey": "kamui wada",
+      "albumKey": "kamui wada is in the house",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-18",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Omasta",
+      "album": "Hits Different",
+      "artistKey": "omasta",
+      "albumKey": "hits different",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-18",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Stones Taro",
+      "album": "Luminous Alluvium",
+      "artistKey": "stones taro",
+      "albumKey": "luminous alluvium",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-18",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Takuya Nakamura & Tim Reaper",
+      "album": "Shape the Future",
+      "artistKey": "takuya nakamura and tim reaper",
+      "albumKey": "shape the future",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-18",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Toro y Moi",
+      "album": "Unusua",
+      "artistKey": "toro y moi",
+      "albumKey": "unusua",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-18",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Rochelle Jordan",
+      "album": "Disc 3",
+      "artistKey": "rochelle jordan",
+      "albumKey": "disc 3",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-17",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Styles P x DJ Jazzy Jeff",
+      "album": "Say Peace",
+      "artistKey": "styles p x dj jazzy jeff",
+      "albumKey": "say peace",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-17",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Too Many Zooz",
+      "album": "Hip Hop Instrumentals",
+      "artistKey": "too many zooz",
+      "albumKey": "hip hop instrumentals",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-17",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Gus Englehorn",
       "album": "The Broken Balladeer",
       "artistKey": "gus englehorn",
@@ -15503,24 +15874,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Toro y Moi",
-      "album": "Unusua",
-      "artistKey": "toro y moi",
-      "albumKey": "unusua",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-08",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Vanessa Bedoret",
       "album": "About Time",
       "artistKey": "vanessa bedoret",
@@ -15567,132 +15920,6 @@
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
           "publishedAt": "2026-12-08",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Agnes Obel",
-      "album": "The Meaning of Flowers",
-      "artistKey": "agnes obel",
-      "albumKey": "the meaning of flowers",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-06",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Altın Gün",
-      "album": "Live on KEXP",
-      "artistKey": "alt n gun",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-06",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Gudsforladt",
-      "album": "The Sword and the Scepter",
-      "artistKey": "gudsforladt",
-      "albumKey": "the sword and the scepter",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-06",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Meshell Ndegeocello & Lianne La Havas",
-      "album": "Synonym",
-      "artistKey": "meshell ndegeocello and lianne la havas",
-      "albumKey": "synonym",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-06",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "OSEES",
-      "album": "Live on KEXP",
-      "artistKey": "osees",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-06",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Tolstoys",
-      "album": "Naked",
-      "artistKey": "tolstoys",
-      "albumKey": "naked",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-06",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Wyclef Jean, Robert Glasper, Godwin Louis & Patrick Pelissier",
-      "album": "Q Theory - Quantum Leap, Vol. 2",
-      "artistKey": "wyclef jean robert glasper godwin louis and patrick pelissier",
-      "albumKey": "q theory quantum leap vol 2",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-06",
           "url": "https://www.kexp.org/playlist/"
         }
       ],

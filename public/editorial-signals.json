@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:45:45.894Z",
+  "generatedAt": "2026-12-20T13:59:38.739Z",
   "items": [
     {
       "artist": "Kelela",
@@ -409,6 +409,31 @@
       "mentionCount": 2
     },
     {
+      "artist": "Rosetta",
+      "album": "Temporal Lapse",
+      "artistKey": "rosetta",
+      "albumKey": "temporal lapse",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-20",
+          "url": "https://www.kexp.org/playlist/"
+        },
+        {
+          "sourceId": "bandcamp-album-of-the-day",
+          "sourceLabel": "Bandcamp Album of the Day",
+          "weight": 4,
+          "publishedAt": "2026-11-24",
+          "url": "https://daily.bandcamp.com/album-of-the-day/rosetta-temporal-lapse-review"
+        }
+      ],
+      "editorialWeight": 9,
+      "multiSourceBonus": 2,
+      "mentionCount": 2
+    },
+    {
       "artist": "Westside Cowboy",
       "album": "It Goes On",
       "artistKey": "westside cowboy",
@@ -726,6 +751,24 @@
       ],
       "editorialWeight": 6,
       "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Van Morrison",
+      "album": "Veedon Fleece",
+      "artistKey": "van morrison",
+      "albumKey": "veedon fleece",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-20",
+          "url": "https://pitchfork.com/reviews/albums/van-morrison-veedon-fleece/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -1172,24 +1215,6 @@
           "weight": 5,
           "publishedAt": "2026-12-09",
           "url": "https://pitchfork.com/reviews/albums/eliane-radigue-occam-xiii-occam-river-xi-occam-v/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Polo Perks",
-      "album": "3500",
-      "artistKey": "polo perks",
-      "albumKey": "3500",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-09",
-          "url": "https://pitchfork.com/reviews/albums/polo-perks-3500/"
         }
       ],
       "editorialWeight": 5,
@@ -9891,24 +9916,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Rosetta",
-      "album": "Temporal Lapse",
-      "artistKey": "rosetta",
-      "albumKey": "temporal lapse",
-      "sources": [
-        {
-          "sourceId": "bandcamp-album-of-the-day",
-          "sourceLabel": "Bandcamp Album of the Day",
-          "weight": 4,
-          "publishedAt": "2026-11-24",
-          "url": "https://daily.bandcamp.com/album-of-the-day/rosetta-temporal-lapse-review"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Star&#8217;s Revenge",
       "album": "Star&#8217;s Revenge II",
       "artistKey": "star and 8217 s revenge",
@@ -13707,6 +13714,96 @@
       "mentionCount": 1
     },
     {
+      "artist": "Betcha",
+      "album": "Angela",
+      "artistKey": "betcha",
+      "albumKey": "angela",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-20",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Hermanos Gutiérrez",
+      "album": "Live on KEXP",
+      "artistKey": "hermanos gutierrez",
+      "albumKey": "live on kexp",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-20",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Danielle Ponder",
+      "album": "Everything Has Changed",
+      "artistKey": "danielle ponder",
+      "albumKey": "everything has changed",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-19",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Jamie She",
+      "album": "Christmas EP 2",
+      "artistKey": "jamie she",
+      "albumKey": "christmas ep 2",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-19",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "TOMORA, AURORA & Tom Rowlands",
+      "album": "CELEBRATION",
+      "artistKey": "tomora aurora and tom rowlands",
+      "albumKey": "celebration",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-19",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "ACTORS",
       "album": "Our Love Will Live Forever",
       "artistKey": "actors",
@@ -13819,24 +13916,6 @@
       "album": "Great Jobs",
       "artistKey": "gyrofield",
       "albumKey": "great jobs",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Hermanos Gutiérrez",
-      "album": "Live on KEXP",
-      "artistKey": "hermanos gutierrez",
-      "albumKey": "live on kexp",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -15481,78 +15560,6 @@
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
           "publishedAt": "2026-12-10",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "D’Angelo & Slingbaum",
-      "album": "Kamikazi",
-      "artistKey": "dangelo and slingbaum",
-      "albumKey": "kamikazi",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-10",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Lucha Luna",
-      "album": "BRILLA BRILLA (REMIXED)",
-      "artistKey": "lucha luna",
-      "albumKey": "brilla brilla remixed",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-10",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Rochelle Jordan",
-      "album": "Disc 4",
-      "artistKey": "rochelle jordan",
-      "albumKey": "disc 4",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-10",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "En Attendant Ana",
-      "album": "Glitch Out",
-      "artistKey": "en attendant ana",
-      "albumKey": "glitch out",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-09",
           "url": "https://www.kexp.org/playlist/"
         }
       ],

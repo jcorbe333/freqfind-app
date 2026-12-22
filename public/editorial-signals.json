@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:28:16.196Z",
+  "generatedAt": "2026-12-22T15:29:02.679Z",
   "items": [
     {
       "artist": "Vanishing Twin",
@@ -223,6 +223,31 @@
         }
       ],
       "editorialWeight": 11,
+      "multiSourceBonus": 2,
+      "mentionCount": 2
+    },
+    {
+      "artist": "Girl Ultra",
+      "album": "RRRomeo",
+      "artistKey": "girl ultra",
+      "albumKey": "rrromeo",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-22",
+          "url": "https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/"
+        },
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-13",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 10,
       "multiSourceBonus": 2,
       "mentionCount": 2
     },
@@ -1190,24 +1215,6 @@
           "weight": 5,
           "publishedAt": "2026-12-10",
           "url": "https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Burial",
-      "album": "Shy Occult / Laters EP",
-      "artistKey": "burial",
-      "albumKey": "shy occult laters ep",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-09",
-          "url": "https://pitchfork.com/reviews/albums/burial-shy-occult-laters-ep/"
         }
       ],
       "editorialWeight": 5,
@@ -9207,6 +9214,24 @@
       "mentionCount": 1
     },
     {
+      "artist": "Qasu",
+      "album": "Serpent Of The Invisible",
+      "artistKey": "qasu",
+      "albumKey": "serpent of the invisible",
+      "sources": [
+        {
+          "sourceId": "the-quietus",
+          "sourceLabel": "The Quietus",
+          "weight": 4,
+          "publishedAt": "2026-12-22",
+          "url": "https://thequietus.com/quietus-reviews/qasu-serpent-of-the-invisible/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Kali Malone",
       "album": "Burning Song",
       "artistKey": "kali malone",
@@ -9416,24 +9441,6 @@
           "weight": 4,
           "publishedAt": "2026-12-11",
           "url": "https://thequietus.com/quietus-reviews/tom-mudd-cord-collisions/"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Power Chords",
-      "album": "Power Chords",
-      "artistKey": "power chords",
-      "albumKey": "power chords",
-      "sources": [
-        {
-          "sourceId": "the-quietus",
-          "sourceLabel": "The Quietus",
-          "weight": 4,
-          "publishedAt": "2026-12-10",
-          "url": "https://thequietus.com/quietus-reviews/power-chords-power-chords-review/"
         }
       ],
       "editorialWeight": 4,
@@ -13653,6 +13660,240 @@
       "mentionCount": 1
     },
     {
+      "artist": "Basic Rhythm",
+      "album": "Enter The Dance EP",
+      "artistKey": "basic rhythm",
+      "albumKey": "enter the dance ep",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-22",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Dear Pola",
+      "album": "Dear Pola",
+      "artistKey": "dear pola",
+      "albumKey": "dear pola",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-22",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Dom & Roland, Benny L",
+      "album": "Dom & Benny L",
+      "artistKey": "dom and roland benny l",
+      "albumKey": "dom and benny l",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-22",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Facta & K-LONE",
+      "album": "Miniskrrrt",
+      "artistKey": "facta and k lone",
+      "albumKey": "miniskrrrt",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-22",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Hidden Spheres",
+      "album": "Dreaming",
+      "artistKey": "hidden spheres",
+      "albumKey": "dreaming",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-22",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Serenity Complex",
+      "album": "The Garden",
+      "artistKey": "serenity complex",
+      "albumKey": "the garden",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-22",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Skee Mask",
+      "album": "Peacemanagement",
+      "artistKey": "skee mask",
+      "albumKey": "peacemanagement",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-22",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Speaker Louis",
+      "album": "Parallel, Vol. 2",
+      "artistKey": "speaker louis",
+      "albumKey": "parallel vol 2",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-22",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Tele Novella",
+      "album": "I Still Do",
+      "artistKey": "tele novella",
+      "albumKey": "i still do",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-22",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Tim Reaper",
+      "album": "Farlands EP",
+      "artistKey": "tim reaper",
+      "albumKey": "farlands ep",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-22",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Tim Reaper ft. Harmony",
+      "album": "Farlands EP",
+      "artistKey": "tim reaper ft harmony",
+      "albumKey": "farlands ep",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-22",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Toro y Moi",
+      "album": "Unusua",
+      "artistKey": "toro y moi",
+      "albumKey": "unusua",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-22",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "US + THEM",
+      "album": "ARRIVAL EP",
+      "artistKey": "us them",
+      "albumKey": "arrival ep",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-22",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "AySay",
       "album": "Mal",
       "artistKey": "aysay",
@@ -13779,10 +14020,46 @@
       "mentionCount": 1
     },
     {
+      "artist": "SANA SANA MÚSICA",
+      "album": "Hay Que Volver",
+      "artistKey": "sana sana musica",
+      "albumKey": "hay que volver",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-21",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Surely Shirley",
       "album": "Heartblush",
       "artistKey": "surely shirley",
       "albumKey": "heartblush",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-21",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Sycco",
+      "album": "Look Up",
+      "artistKey": "sycco",
+      "albumKey": "look up",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -14323,24 +14600,6 @@
       "album": "Live on KEXP",
       "artistKey": "the womack sisters",
       "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Toro y Moi",
-      "album": "Unusua",
-      "artistKey": "toro y moi",
-      "albumKey": "unusua",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -15169,24 +15428,6 @@
       "album": "Queiro Que Mami (El Búho Remix)",
       "artistKey": "earthtones and verito asprilla",
       "albumKey": "queiro que mami el buho remix",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-13",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Girl Ultra",
-      "album": "RRRomeo",
-      "artistKey": "girl ultra",
-      "albumKey": "rrromeo",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",

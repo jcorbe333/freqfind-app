@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:29:02.679Z",
+  "generatedAt": "2026-12-23T15:25:59.362Z",
   "items": [
     {
       "artist": "Vanishing Twin",
@@ -754,6 +754,24 @@
       "mentionCount": 1
     },
     {
+      "artist": "Matilda Tjader",
+      "album": "Shelf Life",
+      "artistKey": "matilda tjader",
+      "albumKey": "shelf life",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-23",
+          "url": "https://pitchfork.com/reviews/albums/matilda-tjader-shelf-life/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Xaviersobased",
       "album": "Mo Control aka Moken Trol EP",
       "artistKey": "xaviersobased",
@@ -1179,24 +1197,6 @@
           "weight": 5,
           "publishedAt": "2026-12-10",
           "url": "https://pitchfork.com/reviews/albums/catherine-elicson-river-of-fat/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Flora Hibberd",
-      "album": "Mammoth",
-      "artistKey": "flora hibberd",
-      "albumKey": "mammoth",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-10",
-          "url": "https://pitchfork.com/reviews/albums/flora-hibberd-mammoth/"
         }
       ],
       "editorialWeight": 5,
@@ -13660,6 +13660,60 @@
       "mentionCount": 1
     },
     {
+      "artist": "fanclubwallet",
+      "album": "Cotton Mouth",
+      "artistKey": "fanclubwallet",
+      "albumKey": "cotton mouth",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-23",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Imperial Teen",
+      "album": "All Over You",
+      "artistKey": "imperial teen",
+      "albumKey": "all over you",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-23",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "SAULT",
+      "album": "Untitled (Courage)",
+      "artistKey": "sault",
+      "albumKey": "untitled courage",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-23",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Basic Rhythm",
       "album": "Enter The Dance EP",
       "artistKey": "basic rhythm",
@@ -13736,6 +13790,24 @@
       "album": "Dreaming",
       "artistKey": "hidden spheres",
       "albumKey": "dreaming",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-22",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Isabeau Waia’u Walker",
+      "album": "Cloudhunter",
+      "artistKey": "isabeau waiau walker",
+      "albumKey": "cloudhunter",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -15470,114 +15542,6 @@
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
           "publishedAt": "2026-12-13",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "New Translations",
-      "album": "Modern Lovers",
-      "artistKey": "new translations",
-      "albumKey": "modern lovers",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-13",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Sea Wolf",
-      "album": "Stroke of Nine",
-      "artistKey": "sea wolf",
-      "albumKey": "stroke of nine",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-13",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Sarakiniko",
-      "album": "Pyrocène",
-      "artistKey": "sarakiniko",
-      "albumKey": "pyrocene",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-12",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Slowdive",
-      "album": "Live on KEXP",
-      "artistKey": "slowdive",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-12",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "The Sonics",
-      "album": "Live on KEXP",
-      "artistKey": "the sonics",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-12",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "The Watergirls",
-      "album": "The Whole of the Moon",
-      "artistKey": "the watergirls",
-      "albumKey": "the whole of the moon",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-12",
           "url": "https://www.kexp.org/playlist/"
         }
       ],

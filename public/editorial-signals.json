@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:24:04.371Z",
+  "generatedAt": "2026-12-26T14:37:09.799Z",
   "items": [
     {
       "artist": "Vanishing Twin",
@@ -402,31 +402,6 @@
       "mentionCount": 2
     },
     {
-      "artist": "Westside Cowboy",
-      "album": "It Goes On",
-      "artistKey": "westside cowboy",
-      "albumKey": "it goes on",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-16",
-          "url": "https://www.kexp.org/playlist/"
-        },
-        {
-          "sourceId": "stereogum-album-of-the-week",
-          "sourceLabel": "Stereogum Album of the Week",
-          "weight": 4,
-          "publishedAt": "2026-08-18",
-          "url": "https://stereogum.com/2508517/album-of-the-week-westside-cowboy-it-goes-on/reviews/album-of-the-week/"
-        }
-      ],
-      "editorialWeight": 9,
-      "multiSourceBonus": 2,
-      "mentionCount": 2
-    },
-    {
       "artist": "Panda Bear",
       "album": "pb band live 25 at power station",
       "artistKey": "panda bear",
@@ -658,6 +633,24 @@
       ],
       "editorialWeight": 6,
       "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Sebadoh",
+      "album": "Harmacy (30th Anniversary Expanded Edition)",
+      "artistKey": "sebadoh",
+      "albumKey": "harmacy 30th anniversary expanded edition",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-26",
+          "url": "https://pitchfork.com/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -1104,24 +1097,6 @@
           "weight": 5,
           "publishedAt": "2026-12-10",
           "url": "https://pitchfork.com/reviews/albums/2-chainz-playaz-only-live-once/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Catherine Elicson",
-      "album": "River of Fat",
-      "artistKey": "catherine elicson",
-      "albumKey": "river of fat",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-10",
-          "url": "https://pitchfork.com/reviews/albums/catherine-elicson-river-of-fat/"
         }
       ],
       "editorialWeight": 5,
@@ -9301,24 +9276,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Lime Garden",
-      "album": "Maybe Not Tonight",
-      "artistKey": "lime garden",
-      "albumKey": "maybe not tonight",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-16",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 1,
-      "mentionCount": 1
-    },
-    {
       "artist": "Oren Ambarchi",
       "album": "Prophetic Perfect Tense",
       "artistKey": "oren ambarchi",
@@ -9586,24 +9543,6 @@
       ],
       "editorialWeight": 4,
       "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Lime Garden",
-      "album": "Moving Target",
-      "artistKey": "lime garden",
-      "albumKey": "moving target",
-      "sources": [
-        {
-          "sourceId": "indieshuffle",
-          "sourceLabel": "IndieShuffle",
-          "weight": 3,
-          "publishedAt": "2026-11-24",
-          "url": "https://www.indieshuffle.com/lime-garden-moving-target"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 1,
       "mentionCount": 1
     },
     {
@@ -10896,6 +10835,24 @@
           "weight": 4,
           "publishedAt": "2026-08-18",
           "url": "https://daily.bandcamp.com/album-of-the-day/michael-christmas-chris-crack-girl-talk-dont-come-to-my-house-sharing-your-location-review"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Westside Cowboy",
+      "album": "It Goes On",
+      "artistKey": "westside cowboy",
+      "albumKey": "it goes on",
+      "sources": [
+        {
+          "sourceId": "stereogum-album-of-the-week",
+          "sourceLabel": "Stereogum Album of the Week",
+          "weight": 4,
+          "publishedAt": "2026-08-18",
+          "url": "https://stereogum.com/2508517/album-of-the-week-westside-cowboy-it-goes-on/reviews/album-of-the-week/"
         }
       ],
       "editorialWeight": 4,
@@ -13603,6 +13560,24 @@
       "mentionCount": 1
     },
     {
+      "artist": "The Fray",
+      "album": "A Light That Waits",
+      "artistKey": "the fray",
+      "albumKey": "a light that waits",
+      "sources": [
+        {
+          "sourceId": "indieshuffle",
+          "sourceLabel": "IndieShuffle",
+          "weight": 3,
+          "publishedAt": "2026-12-26",
+          "url": "https://www.indieshuffle.com/the-fray-a-light-that-waits"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "TEAL",
       "album": "Love Comes Thru",
       "artistKey": "teal",
@@ -14737,42 +14712,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Gus Englehorn",
-      "album": "The Broken Balladeer",
-      "artistKey": "gus englehorn",
-      "albumKey": "the broken balladeer",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-16",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "U2",
-      "album": "Carnaval de Luz",
-      "artistKey": "u2",
-      "albumKey": "carnaval de luz",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-16",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Lancer",
       "album": "If I Hurt Myself",
       "artistKey": "lancer",
@@ -14838,6 +14777,24 @@
           "weight": 3,
           "publishedAt": "2026-11-27",
           "url": "https://www.indieshuffle.com/mark-william-lewis-tomorrow-is-perfect"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Lime Garden",
+      "album": "Moving Target",
+      "artistKey": "lime garden",
+      "albumKey": "moving target",
+      "sources": [
+        {
+          "sourceId": "indieshuffle",
+          "sourceLabel": "IndieShuffle",
+          "weight": 3,
+          "publishedAt": "2026-11-24",
+          "url": "https://www.indieshuffle.com/lime-garden-moving-target"
         }
       ],
       "editorialWeight": 3,
@@ -15270,24 +15227,6 @@
           "weight": 3,
           "publishedAt": "2026-08-06",
           "url": "https://www.indieshuffle.com/brandano-life-g-on"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "SOFI TUKKER",
-      "album": "Barthelona",
-      "artistKey": "sofi tukker",
-      "albumKey": "barthelona",
-      "sources": [
-        {
-          "sourceId": "indieshuffle",
-          "sourceLabel": "IndieShuffle",
-          "weight": 3,
-          "publishedAt": "2026-08-01",
-          "url": "https://www.indieshuffle.com/sofi-tukker-barthelona"
         }
       ],
       "editorialWeight": 3,

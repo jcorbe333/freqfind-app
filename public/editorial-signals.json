@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:37:09.799Z",
+  "generatedAt": "2026-12-27T14:59:10.265Z",
   "items": [
     {
       "artist": "Vanishing Twin",
@@ -13560,6 +13560,132 @@
       "mentionCount": 1
     },
     {
+      "artist": "ACTORS",
+      "album": "Our Love Will Live Forever",
+      "artistKey": "actors",
+      "albumKey": "our love will live forever",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-27",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "KNEECAP & Kelly Lee Owens",
+      "album": "FENIAN (Kelly Lee Owens Remix)",
+      "artistKey": "kneecap and kelly lee owens",
+      "albumKey": "fenian kelly lee owens remix",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-27",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "MUNA",
+      "album": "Dancing On The Wall (Deluxe Edition)",
+      "artistKey": "muna",
+      "albumKey": "dancing on the wall deluxe edition",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-27",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "BALTHVS",
+      "album": "Manifest",
+      "artistKey": "balthvs",
+      "albumKey": "manifest",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-26",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Ibibio Sound Machine",
+      "album": "Chopping Mountain",
+      "artistKey": "ibibio sound machine",
+      "albumKey": "chopping mountain",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-26",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Isabeau Waia’u Walker",
+      "album": "Cloudhunter",
+      "artistKey": "isabeau waiau walker",
+      "albumKey": "cloudhunter",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-26",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Robin Kester",
+      "album": "Perspective (Tom Sharkett Remix)",
+      "artistKey": "robin kester",
+      "albumKey": "perspective tom sharkett remix",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-26",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "The Fray",
       "album": "A Light That Waits",
       "artistKey": "the fray",
@@ -13780,24 +13906,6 @@
       "album": "Dreaming",
       "artistKey": "hidden spheres",
       "albumKey": "dreaming",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-22",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Isabeau Waia’u Walker",
-      "album": "Cloudhunter",
-      "artistKey": "isabeau waiau walker",
-      "albumKey": "cloudhunter",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -14352,42 +14460,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "ACTORS",
-      "album": "Our Love Will Live Forever",
-      "artistKey": "actors",
-      "albumKey": "our love will live forever",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "BALTHVS",
-      "album": "Manifest",
-      "artistKey": "balthvs",
-      "albumKey": "manifest",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "BCee & Makoto",
       "album": "Head Above The Water / The Light We Found",
       "artistKey": "bcee and makoto",
@@ -14650,60 +14722,6 @@
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
           "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Rochelle Jordan",
-      "album": "Disc 3",
-      "artistKey": "rochelle jordan",
-      "albumKey": "disc 3",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-17",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Styles P x DJ Jazzy Jeff",
-      "album": "Say Peace",
-      "artistKey": "styles p x dj jazzy jeff",
-      "albumKey": "say peace",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-17",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Too Many Zooz",
-      "album": "Hip Hop Instrumentals",
-      "artistKey": "too many zooz",
-      "albumKey": "hip hop instrumentals",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-17",
           "url": "https://www.kexp.org/playlist/"
         }
       ],
@@ -15144,24 +15162,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Bonobo",
-      "album": "Always on Your Side (Ft. Joy Crookes)",
-      "artistKey": "bonobo",
-      "albumKey": "always on your side ft joy crookes",
-      "sources": [
-        {
-          "sourceId": "indieshuffle",
-          "sourceLabel": "IndieShuffle",
-          "weight": 3,
-          "publishedAt": "2026-08-20",
-          "url": "https://www.indieshuffle.com/bonobo-always-on-your-side-ft-joy-crookes"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "No New Lovers",
       "album": "Cycles",
       "artistKey": "no new lovers",
@@ -15173,60 +15173,6 @@
           "weight": 3,
           "publishedAt": "2026-08-20",
           "url": "https://www.indieshuffle.com/no-new-lovers-cycles"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Fred Again",
-      "album": "Mabe (Ft. Latin Mafia & Mabe Fratti)",
-      "artistKey": "fred again",
-      "albumKey": "mabe ft latin mafia and mabe fratti",
-      "sources": [
-        {
-          "sourceId": "indieshuffle",
-          "sourceLabel": "IndieShuffle",
-          "weight": 3,
-          "publishedAt": "2026-08-17",
-          "url": "https://www.indieshuffle.com/fred-again-mabe-ft-latin-mafia-mabe-fratti"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Angus & Julia Stone",
-      "album": "Celestial Bodies",
-      "artistKey": "angus and julia stone",
-      "albumKey": "celestial bodies",
-      "sources": [
-        {
-          "sourceId": "indieshuffle",
-          "sourceLabel": "IndieShuffle",
-          "weight": 3,
-          "publishedAt": "2026-08-14",
-          "url": "https://www.indieshuffle.com/angus-julia-stone-celestial-bodies"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "BRANDANO",
-      "album": "Life g/on",
-      "artistKey": "brandano",
-      "albumKey": "life g on",
-      "sources": [
-        {
-          "sourceId": "indieshuffle",
-          "sourceLabel": "IndieShuffle",
-          "weight": 3,
-          "publishedAt": "2026-08-06",
-          "url": "https://www.indieshuffle.com/brandano-life-g-on"
         }
       ],
       "editorialWeight": 3,

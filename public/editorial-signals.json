@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:59:10.265Z",
+  "generatedAt": "2026-12-28T18:24:27.384Z",
   "items": [
     {
       "artist": "Vanishing Twin",
@@ -456,24 +456,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Chelsea Wolfe",
-      "album": "She Reaches Out to She Reaches Out to She",
-      "artistKey": "chelsea wolfe",
-      "albumKey": "she reaches out to she reaches out to she",
-      "sources": [
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2024-01-01",
-          "url": "https://theneedledrop.com/loved-list/2024/"
-        }
-      ],
-      "editorialWeight": 6,
-      "multiSourceBonus": 1,
-      "mentionCount": 1
-    },
-    {
       "artist": "Kim Gordon",
       "album": "The Collective",
       "artistKey": "kim gordon",
@@ -633,6 +615,24 @@
       ],
       "editorialWeight": 6,
       "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Claire Rousay Martyna Basta",
+      "album": "hotel room",
+      "artistKey": "claire rousay martyna basta",
+      "albumKey": "hotel room",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-28",
+          "url": "https://pitchfork.com/reviews/albums/claire-rousay-martyna-basta-hotel-room/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -1079,24 +1079,6 @@
           "weight": 5,
           "publishedAt": "2026-12-11",
           "url": "https://pitchfork.com/reviews/albums/team-dresch-furthermore/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "2 Chainz",
-      "album": "Playaz Only Live Once",
-      "artistKey": "2 chainz",
-      "albumKey": "playaz only live once",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-10",
-          "url": "https://pitchfork.com/reviews/albums/2-chainz-playaz-only-live-once/"
         }
       ],
       "editorialWeight": 5,
@@ -3304,6 +3286,24 @@
       "album": "It’s Sorted",
       "artistKey": "cheekface",
       "albumKey": "its sorted",
+      "sources": [
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2024-01-01",
+          "url": "https://theneedledrop.com/loved-list/2024/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Chelsea Wolfe",
+      "album": "She Reaches Out to She Reaches Out to She",
+      "artistKey": "chelsea wolfe",
+      "albumKey": "she reaches out to she reaches out to she",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -9204,24 +9204,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Chelsea Wolfe",
-      "album": "Live on KEXP",
-      "artistKey": "chelsea wolfe",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 1,
-      "mentionCount": 1
-    },
-    {
       "artist": "On Fillmore",
       "album": "Inferno",
       "artistKey": "on fillmore",
@@ -13560,10 +13542,136 @@
       "mentionCount": 1
     },
     {
+      "artist": "Dear  Pola",
+      "album": "Dear Pola",
+      "artistKey": "dear pola",
+      "albumKey": "dear pola",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-28",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Everything But The Girl",
+      "album": "Blue Reservoir",
+      "artistKey": "everything but the girl",
+      "albumKey": "blue reservoir",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-28",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "freekind.",
+      "album": "What A Life",
+      "artistKey": "freekind",
+      "albumKey": "what a life",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-28",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "SAULT",
+      "album": "Untitled (Courage)",
+      "artistKey": "sault",
+      "albumKey": "untitled courage",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-28",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "ACTORS",
       "album": "Our Love Will Live Forever",
       "artistKey": "actors",
       "albumKey": "our love will live forever",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-27",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Camille Munn",
+      "album": "Desire to Be",
+      "artistKey": "camille munn",
+      "albumKey": "desire to be",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-27",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Gayance feat. Waahli & Jarreau Vandal",
+      "album": "roaming",
+      "artistKey": "gayance feat waahli and jarreau vandal",
+      "albumKey": "roaming",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-27",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Ibibio Sound Machine",
+      "album": "Chopping Mountain",
+      "artistKey": "ibibio sound machine",
+      "albumKey": "chopping mountain",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -13614,16 +13722,16 @@
       "mentionCount": 1
     },
     {
-      "artist": "BALTHVS",
-      "album": "Manifest",
-      "artistKey": "balthvs",
-      "albumKey": "manifest",
+      "artist": "The Leaf Library",
+      "album": "After The Rain, Strange Seeds",
+      "artistKey": "the leaf library",
+      "albumKey": "after the rain strange seeds",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
-          "publishedAt": "2026-12-26",
+          "publishedAt": "2026-12-27",
           "url": "https://www.kexp.org/playlist/"
         }
       ],
@@ -13632,10 +13740,10 @@
       "mentionCount": 1
     },
     {
-      "artist": "Ibibio Sound Machine",
-      "album": "Chopping Mountain",
-      "artistKey": "ibibio sound machine",
-      "albumKey": "chopping mountain",
+      "artist": "BALTHVS",
+      "album": "Manifest",
+      "artistKey": "balthvs",
+      "albumKey": "manifest",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -13794,24 +13902,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "SAULT",
-      "album": "Untitled (Courage)",
-      "artistKey": "sault",
-      "albumKey": "untitled courage",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-23",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Tim Reaper",
       "album": "Farlands EP",
       "artistKey": "tim reaper",
@@ -13834,24 +13924,6 @@
       "album": "Enter The Dance EP",
       "artistKey": "basic rhythm",
       "albumKey": "enter the dance ep",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-22",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Dear Pola",
-      "album": "Dear Pola",
-      "artistKey": "dear pola",
-      "albumKey": "dear pola",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -14086,24 +14158,6 @@
       "album": "Uncle",
       "artistKey": "fish narc",
       "albumKey": "uncle",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-21",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "freekind.",
-      "album": "What A Life",
-      "artistKey": "freekind",
-      "albumKey": "what a life",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -14388,24 +14442,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "The Leaf Library",
-      "album": "After The Rain, Strange Seeds",
-      "artistKey": "the leaf library",
-      "albumKey": "after the rain strange seeds",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-20",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Danielle Ponder",
       "album": "Everything Has Changed",
       "artistKey": "danielle ponder",
@@ -14452,276 +14488,6 @@
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
           "publishedAt": "2026-12-19",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "BCee & Makoto",
-      "album": "Head Above The Water / The Light We Found",
-      "artistKey": "bcee and makoto",
-      "albumKey": "head above the water the light we found",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "DJ BORING & Miso Extra",
-      "album": "Waste Another Day",
-      "artistKey": "dj boring and miso extra",
-      "albumKey": "waste another day",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "FiFi Zhang & Dazegxd",
-      "album": "FLEETING HEARTS: REBIRTH",
-      "artistKey": "fifi zhang and dazegxd",
-      "albumKey": "fleeting hearts rebirth",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Getdown Services",
-      "album": "Live on KEXP",
-      "artistKey": "getdown services",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "gyrofield",
-      "album": "Great Jobs",
-      "artistKey": "gyrofield",
-      "albumKey": "great jobs",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "JIALING & Seimei",
-      "album": "Test Tone / Dual Circuit",
-      "artistKey": "jialing and seimei",
-      "albumKey": "test tone dual circuit",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Jianbo",
-      "album": "Blinder",
-      "artistKey": "jianbo",
-      "albumKey": "blinder",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Jianbo",
-      "album": "Rainman",
-      "artistKey": "jianbo",
-      "albumKey": "rainman",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Jianbo",
-      "album": "VAT",
-      "artistKey": "jianbo",
-      "albumKey": "vat",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Kamui Wada",
-      "album": "KAMUI WADA IS IN THE HOUSE",
-      "artistKey": "kamui wada",
-      "albumKey": "kamui wada is in the house",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Modest Mouse",
-      "album": "Live on KEXP",
-      "artistKey": "modest mouse",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Omasta",
-      "album": "Hits Different",
-      "artistKey": "omasta",
-      "albumKey": "hits different",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Stones Taro",
-      "album": "Luminous Alluvium",
-      "artistKey": "stones taro",
-      "albumKey": "luminous alluvium",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Takuya Nakamura & Tim Reaper",
-      "album": "Shape the Future",
-      "artistKey": "takuya nakamura and tim reaper",
-      "albumKey": "shape the future",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "The Womack Sisters",
-      "album": "Live on KEXP",
-      "artistKey": "the womack sisters",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-18",
           "url": "https://www.kexp.org/playlist/"
         }
       ],

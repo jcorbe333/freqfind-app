@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:24:27.384Z",
+  "generatedAt": "2026-12-29T16:08:25.704Z",
   "items": [
     {
       "artist": "Vanishing Twin",
@@ -223,6 +223,31 @@
         }
       ],
       "editorialWeight": 11,
+      "multiSourceBonus": 2,
+      "mentionCount": 2
+    },
+    {
+      "artist": "Tinashe",
+      "album": "Popstar",
+      "artistKey": "tinashe",
+      "albumKey": "popstar",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-29",
+          "url": "https://www.kexp.org/playlist/"
+        },
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2026-01-01",
+          "url": "https://theneedledrop.com/loved-list/2026/"
+        }
+      ],
+      "editorialWeight": 10,
       "multiSourceBonus": 2,
       "mentionCount": 2
     },
@@ -503,6 +528,24 @@
           "weight": 5,
           "publishedAt": "2024-01-01",
           "url": "https://theneedledrop.com/loved-list/2024/"
+        }
+      ],
+      "editorialWeight": 6,
+      "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Tinashe",
+      "album": "BB/ANG3L",
+      "artistKey": "tinashe",
+      "albumKey": "bb ang3l",
+      "sources": [
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2023-01-01",
+          "url": "https://theneedledrop.com/loved-list/2023/"
         }
       ],
       "editorialWeight": 6,
@@ -1079,24 +1122,6 @@
           "weight": 5,
           "publishedAt": "2026-12-11",
           "url": "https://pitchfork.com/reviews/albums/team-dresch-furthermore/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Happydranker",
-      "album": "The Clean Up Crew - Volume 1",
-      "artistKey": "happydranker",
-      "albumKey": "the clean up crew volume 1",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-10",
-          "url": "https://pitchfork.com/reviews/albums/happydranker-the-clean-up-crew-volume-1/"
         }
       ],
       "editorialWeight": 5,
@@ -1918,24 +1943,6 @@
       "album": "WHACK'S MUSEUM",
       "artistKey": "tierra whack",
       "albumKey": "whacks museum",
-      "sources": [
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2026-01-01",
-          "url": "https://theneedledrop.com/loved-list/2026/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Tinashe",
-      "album": "Popstar",
-      "artistKey": "tinashe",
-      "albumKey": "popstar",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -5104,24 +5111,6 @@
       "album": "Everything Harmony",
       "artistKey": "the lemon twigs",
       "albumKey": "everything harmony",
-      "sources": [
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2023-01-01",
-          "url": "https://theneedledrop.com/loved-list/2023/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Tinashe",
-      "album": "BB/ANG3L",
-      "artistKey": "tinashe",
-      "albumKey": "bb ang3l",
       "sources": [
         {
           "sourceId": "needle-drop-loved-list",
@@ -13542,6 +13531,96 @@
       "mentionCount": 1
     },
     {
+      "artist": "Earthtones & Verito Asprilla",
+      "album": "Queiro Que Mami (El Búho Remix)",
+      "artistKey": "earthtones and verito asprilla",
+      "albumKey": "queiro que mami el buho remix",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-29",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Getdown Services",
+      "album": "The Radiator",
+      "artistKey": "getdown services",
+      "albumKey": "the radiator",
+      "sources": [
+        {
+          "sourceId": "indieshuffle",
+          "sourceLabel": "IndieShuffle",
+          "weight": 3,
+          "publishedAt": "2026-12-29",
+          "url": "https://www.indieshuffle.com/getdown-services-the-radiator"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Hante.",
+      "album": "The Only Way Forward",
+      "artistKey": "hante",
+      "albumKey": "the only way forward",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-29",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "TVAM, Sharon Van Etten",
+      "album": "Every Building Casts a Shadow",
+      "artistKey": "tvam sharon van etten",
+      "albumKey": "every building casts a shadow",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-29",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Dean Johnson",
+      "album": "Swingin’ Party",
+      "artistKey": "dean johnson",
+      "albumKey": "swingin party",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-28",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Dear  Pola",
       "album": "Dear Pola",
       "artistKey": "dear pola",
@@ -13582,6 +13661,24 @@
       "album": "What A Life",
       "artistKey": "freekind",
       "albumKey": "what a life",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-28",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "MorMor & Celeste",
+      "album": "No One Alive Will Listen",
+      "artistKey": "mormor and celeste",
+      "albumKey": "no one alive will listen",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -14442,60 +14539,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Danielle Ponder",
-      "album": "Everything Has Changed",
-      "artistKey": "danielle ponder",
-      "albumKey": "everything has changed",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-19",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Jamie She",
-      "album": "Christmas EP 2",
-      "artistKey": "jamie she",
-      "albumKey": "christmas ep 2",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-19",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "TOMORA, AURORA & Tom Rowlands",
-      "album": "CELEBRATION",
-      "artistKey": "tomora aurora and tom rowlands",
-      "albumKey": "celebration",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-19",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Lancer",
       "album": "If I Hurt Myself",
       "artistKey": "lancer",
@@ -14921,24 +14964,6 @@
           "weight": 3,
           "publishedAt": "2026-08-25",
           "url": "https://www.indieshuffle.com/beatenberg-scatterlings-ft-johnny-clegg"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "No New Lovers",
-      "album": "Cycles",
-      "artistKey": "no new lovers",
-      "albumKey": "cycles",
-      "sources": [
-        {
-          "sourceId": "indieshuffle",
-          "sourceLabel": "IndieShuffle",
-          "weight": 3,
-          "publishedAt": "2026-08-20",
-          "url": "https://www.indieshuffle.com/no-new-lovers-cycles"
         }
       ],
       "editorialWeight": 3,

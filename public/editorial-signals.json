@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:08:25.704Z",
+  "generatedAt": "2026-12-30T15:48:22.387Z",
   "items": [
     {
       "artist": "Vanishing Twin",
@@ -236,7 +236,7 @@
           "sourceId": "kexp-song-of-the-day",
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
-          "publishedAt": "2026-12-29",
+          "publishedAt": "2026-12-30",
           "url": "https://www.kexp.org/playlist/"
         },
         {
@@ -402,31 +402,6 @@
       "mentionCount": 2
     },
     {
-      "artist": "Rosetta",
-      "album": "Temporal Lapse",
-      "artistKey": "rosetta",
-      "albumKey": "temporal lapse",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-20",
-          "url": "https://www.kexp.org/playlist/"
-        },
-        {
-          "sourceId": "bandcamp-album-of-the-day",
-          "sourceLabel": "Bandcamp Album of the Day",
-          "weight": 4,
-          "publishedAt": "2026-11-24",
-          "url": "https://daily.bandcamp.com/album-of-the-day/rosetta-temporal-lapse-review"
-        }
-      ],
-      "editorialWeight": 9,
-      "multiSourceBonus": 2,
-      "mentionCount": 2
-    },
-    {
       "artist": "Panda Bear",
       "album": "pb band live 25 at power station",
       "artistKey": "panda bear",
@@ -553,6 +528,24 @@
       "mentionCount": 1
     },
     {
+      "artist": "Sudan Archives",
+      "album": "Natural Brown Prom Queen",
+      "artistKey": "sudan archives",
+      "albumKey": "natural brown prom queen",
+      "sources": [
+        {
+          "sourceId": "needle-drop-loved-list",
+          "sourceLabel": "The Needle Drop Loved List",
+          "weight": 5,
+          "publishedAt": "2022-01-01",
+          "url": "https://theneedledrop.com/loved-list/2022/"
+        }
+      ],
+      "editorialWeight": 6,
+      "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
       "artist": "L’Rain",
       "album": "Fatigue",
       "artistKey": "lrain",
@@ -658,6 +651,24 @@
       ],
       "editorialWeight": 6,
       "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Fucked Up",
+      "album": "Year of the Rooster",
+      "artistKey": "fucked up",
+      "albumKey": "year of the rooster",
+      "sources": [
+        {
+          "sourceId": "pitchfork-bnm",
+          "sourceLabel": "Pitchfork Best New Music",
+          "weight": 5,
+          "publishedAt": "2026-12-30",
+          "url": "https://pitchfork.com/reviews/albums/fucked-up-year-of-the-rooster/"
+        }
+      ],
+      "editorialWeight": 5,
+      "multiSourceBonus": 0,
       "mentionCount": 1
     },
     {
@@ -1068,24 +1079,6 @@
           "weight": 5,
           "publishedAt": "2026-12-12",
           "url": "https://pitchfork.com/reviews/albums/silkworm-firewater-30th-anniversary-edition/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Cute Door",
-      "album": "Impossible Moose",
-      "artistKey": "cute door",
-      "albumKey": "impossible moose",
-      "sources": [
-        {
-          "sourceId": "pitchfork-bnm",
-          "sourceLabel": "Pitchfork Best New Music",
-          "weight": 5,
-          "publishedAt": "2026-12-11",
-          "url": "https://pitchfork.com/reviews/albums/cute-door-impossible-moose/"
         }
       ],
       "editorialWeight": 5,
@@ -6205,24 +6198,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Sudan Archives",
-      "album": "Natural Brown Prom Queen",
-      "artistKey": "sudan archives",
-      "albumKey": "natural brown prom queen",
-      "sources": [
-        {
-          "sourceId": "needle-drop-loved-list",
-          "sourceLabel": "The Needle Drop Loved List",
-          "weight": 5,
-          "publishedAt": "2022-01-01",
-          "url": "https://theneedledrop.com/loved-list/2022/"
-        }
-      ],
-      "editorialWeight": 5,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "SZA",
       "album": "SOS",
       "artistKey": "sza",
@@ -9139,6 +9114,24 @@
       "mentionCount": 1
     },
     {
+      "artist": "Sudan Archives",
+      "album": "YEA YEA YEA (DJ Manny Remix)",
+      "artistKey": "sudan archives",
+      "albumKey": "yea yea yea dj manny remix",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-30",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 1,
+      "mentionCount": 1
+    },
+    {
       "artist": "Qasu",
       "album": "Serpent Of The Invisible",
       "artistKey": "qasu",
@@ -9510,6 +9503,24 @@
           "weight": 4,
           "publishedAt": "2026-11-25",
           "url": "https://daily.bandcamp.com/album-of-the-day/purple-pilgrims-given-to-the-night-review"
+        }
+      ],
+      "editorialWeight": 4,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Rosetta",
+      "album": "Temporal Lapse",
+      "artistKey": "rosetta",
+      "albumKey": "temporal lapse",
+      "sources": [
+        {
+          "sourceId": "bandcamp-album-of-the-day",
+          "sourceLabel": "Bandcamp Album of the Day",
+          "weight": 4,
+          "publishedAt": "2026-11-24",
+          "url": "https://daily.bandcamp.com/album-of-the-day/rosetta-temporal-lapse-review"
         }
       ],
       "editorialWeight": 4,
@@ -13531,10 +13542,190 @@
       "mentionCount": 1
     },
     {
+      "artist": "Dear Pola",
+      "album": "Dear Pola",
+      "artistKey": "dear pola",
+      "albumKey": "dear pola",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-30",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Fcukers",
+      "album": "Beatback - Dylan Brady Remix",
+      "artistKey": "fcukers",
+      "albumKey": "beatback dylan brady remix",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-30",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "freekind.",
+      "album": "What A Life",
+      "artistKey": "freekind",
+      "albumKey": "what a life",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-30",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Gurriers",
+      "album": "Live on KEXP",
+      "artistKey": "gurriers",
+      "albumKey": "live on kexp",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-30",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Jamie Perrett",
+      "album": "The Outlier",
+      "artistKey": "jamie perrett",
+      "albumKey": "the outlier",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-30",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Lowly",
+      "album": "Softy",
+      "artistKey": "lowly",
+      "albumKey": "softy",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-30",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Palo Canto",
+      "album": "Golden Runes",
+      "artistKey": "palo canto",
+      "albumKey": "golden runes",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-30",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "The Killers",
+      "album": "Somebody Told Me (Solomun Remix)",
+      "artistKey": "the killers",
+      "albumKey": "somebody told me solomun remix",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-30",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "The Leaf Library",
+      "album": "After The Rain, Strange Seeds",
+      "artistKey": "the leaf library",
+      "albumKey": "after the rain strange seeds",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-30",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Earthtones & Verito Asprilla",
       "album": "Queiro Que Mami (El Búho Remix)",
       "artistKey": "earthtones and verito asprilla",
       "albumKey": "queiro que mami el buho remix",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-29",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "El Michels Affair & Clairo",
+      "album": "Lavender Buds b/w Nettle Leaves",
+      "artistKey": "el michels affair and clairo",
+      "albumKey": "lavender buds b w nettle leaves",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -13585,6 +13776,60 @@
       "mentionCount": 1
     },
     {
+      "artist": "Robin Kester",
+      "album": "Perspective (Tom Sharkett Remix)",
+      "artistKey": "robin kester",
+      "albumKey": "perspective tom sharkett remix",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-29",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Sassy 009 feat. Blood Orange",
+      "album": "Dreamer+ Deluxe",
+      "artistKey": "sassy 009 feat blood orange",
+      "albumKey": "dreamer deluxe",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-29",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "The Winston Brothers",
+      "album": "Sweets",
+      "artistKey": "the winston brothers",
+      "albumKey": "sweets",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-29",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "TVAM, Sharon Van Etten",
       "album": "Every Building Casts a Shadow",
       "artistKey": "tvam sharon van etten",
@@ -13621,46 +13866,10 @@
       "mentionCount": 1
     },
     {
-      "artist": "Dear  Pola",
-      "album": "Dear Pola",
-      "artistKey": "dear pola",
-      "albumKey": "dear pola",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-28",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Everything But The Girl",
       "album": "Blue Reservoir",
       "artistKey": "everything but the girl",
       "albumKey": "blue reservoir",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-28",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "freekind.",
-      "album": "What A Life",
-      "artistKey": "freekind",
-      "albumKey": "what a life",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -13819,24 +14028,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "The Leaf Library",
-      "album": "After The Rain, Strange Seeds",
-      "artistKey": "the leaf library",
-      "albumKey": "after the rain strange seeds",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-27",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "BALTHVS",
       "album": "Manifest",
       "artistKey": "balthvs",
@@ -13859,24 +14050,6 @@
       "album": "Cloudhunter",
       "artistKey": "isabeau waiau walker",
       "albumKey": "cloudhunter",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-26",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Robin Kester",
-      "album": "Perspective (Tom Sharkett Remix)",
-      "artistKey": "robin kester",
-      "albumKey": "perspective tom sharkett remix",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -14305,24 +14478,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Palo Canto",
-      "album": "Golden Runes",
-      "artistKey": "palo canto",
-      "albumKey": "golden runes",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-21",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "SANA SANA MÚSICA",
       "album": "Hay Que Volver",
       "artistKey": "sana sana musica",
@@ -14431,100 +14586,10 @@
       "mentionCount": 1
     },
     {
-      "artist": "Betcha",
-      "album": "Angela",
-      "artistKey": "betcha",
-      "albumKey": "angela",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-20",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Bleech 9:3",
       "album": "Bleech 9:3",
       "artistKey": "bleech 9 3",
       "albumKey": "bleech 9 3",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-20",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Bobbyy feat. Miguel Atwood‐Ferguson",
-      "album": "TACKYY",
-      "artistKey": "bobbyy feat miguel atwood ferguson",
-      "albumKey": "tackyy",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-20",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Finn Rees",
-      "album": "Feel The Sun",
-      "artistKey": "finn rees",
-      "albumKey": "feel the sun",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-20",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Hermanos Gutiérrez",
-      "album": "Live on KEXP",
-      "artistKey": "hermanos gutierrez",
-      "albumKey": "live on kexp",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-20",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "JFDR",
-      "album": "Lachrimae",
-      "artistKey": "jfdr",
-      "albumKey": "lachrimae",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",

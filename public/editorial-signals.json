@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:55:23.305Z",
+  "generatedAt": "2027-01-01T16:16:48.943Z",
   "items": [
     {
       "artist": "Vanishing Twin",
@@ -236,7 +236,7 @@
           "sourceId": "kexp-song-of-the-day",
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
-          "publishedAt": "2026-12-30",
+          "publishedAt": "2026-12-31",
           "url": "https://www.kexp.org/playlist/"
         },
         {
@@ -13542,6 +13542,42 @@
       "mentionCount": 1
     },
     {
+      "artist": "Bloc Party",
+      "album": "Coming On Strong",
+      "artistKey": "bloc party",
+      "albumKey": "coming on strong",
+      "sources": [
+        {
+          "sourceId": "indieshuffle",
+          "sourceLabel": "IndieShuffle",
+          "weight": 3,
+          "publishedAt": "2027-01-01",
+          "url": "https://www.indieshuffle.com/bloc-party-coming-on-strong"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Everything But the Girl",
+      "album": "Blue Reservoir",
+      "artistKey": "everything but the girl",
+      "albumKey": "blue reservoir",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2027-01-01",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "AJ Suede",
       "album": "Gloom",
       "artistKey": "aj suede",
@@ -13672,6 +13708,24 @@
       "album": "roaming",
       "artistKey": "gayance feat seb hall and gaspar sanz",
       "albumKey": "roaming",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2026-12-31",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Growing Pains",
+      "album": "Daniel Loves Mandy Forever",
+      "artistKey": "growing pains",
+      "albumKey": "daniel loves mandy forever",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -14334,24 +14388,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Everything But The Girl",
-      "album": "Blue Reservoir",
-      "artistKey": "everything but the girl",
-      "albumKey": "blue reservoir",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-28",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "MorMor & Celeste",
       "album": "No One Alive Will Listen",
       "artistKey": "mormor and celeste",
@@ -14614,204 +14650,6 @@
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
           "publishedAt": "2026-12-23",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Basic Rhythm",
-      "album": "Enter The Dance EP",
-      "artistKey": "basic rhythm",
-      "albumKey": "enter the dance ep",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-22",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Dom & Roland, Benny L",
-      "album": "Dom & Benny L",
-      "artistKey": "dom and roland benny l",
-      "albumKey": "dom and benny l",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-22",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Facta & K-LONE",
-      "album": "Miniskrrrt",
-      "artistKey": "facta and k lone",
-      "albumKey": "miniskrrrt",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-22",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Hidden Spheres",
-      "album": "Dreaming",
-      "artistKey": "hidden spheres",
-      "albumKey": "dreaming",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-22",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Serenity Complex",
-      "album": "The Garden",
-      "artistKey": "serenity complex",
-      "albumKey": "the garden",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-22",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Skee Mask",
-      "album": "Peacemanagement",
-      "artistKey": "skee mask",
-      "albumKey": "peacemanagement",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-22",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Speaker Louis",
-      "album": "Parallel, Vol. 2",
-      "artistKey": "speaker louis",
-      "albumKey": "parallel vol 2",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-22",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Tele Novella",
-      "album": "I Still Do",
-      "artistKey": "tele novella",
-      "albumKey": "i still do",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-22",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Tim Reaper ft. Harmony",
-      "album": "Farlands EP",
-      "artistKey": "tim reaper ft harmony",
-      "albumKey": "farlands ep",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-22",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Toro y Moi",
-      "album": "Unusua",
-      "artistKey": "toro y moi",
-      "albumKey": "unusua",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-22",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "US + THEM",
-      "album": "ARRIVAL EP",
-      "artistKey": "us them",
-      "albumKey": "arrival ep",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-22",
           "url": "https://www.kexp.org/playlist/"
         }
       ],

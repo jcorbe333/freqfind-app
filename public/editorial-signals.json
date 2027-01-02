@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:16:48.943Z",
+  "generatedAt": "2027-01-02T14:59:32.898Z",
   "items": [
     {
       "artist": "Vanishing Twin",
@@ -398,6 +398,31 @@
         }
       ],
       "editorialWeight": 10,
+      "multiSourceBonus": 2,
+      "mentionCount": 2
+    },
+    {
+      "artist": "Justice",
+      "album": "Grand Theft Auto VI: Original Score",
+      "artistKey": "justice",
+      "albumKey": "grand theft auto vi original score",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2027-01-01",
+          "url": "https://www.kexp.org/playlist/"
+        },
+        {
+          "sourceId": "bandcamp-album-of-the-day",
+          "sourceLabel": "Bandcamp Album of the Day",
+          "weight": 4,
+          "publishedAt": "2026-12-11",
+          "url": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review"
+        }
+      ],
+      "editorialWeight": 9,
       "multiSourceBonus": 2,
       "mentionCount": 2
     },
@@ -9276,24 +9301,6 @@
       "mentionCount": 1
     },
     {
-      "artist": "Justice",
-      "album": "Grand Theft Auto VI: Original Score",
-      "artistKey": "justice",
-      "albumKey": "grand theft auto vi original score",
-      "sources": [
-        {
-          "sourceId": "bandcamp-album-of-the-day",
-          "sourceLabel": "Bandcamp Album of the Day",
-          "weight": 4,
-          "publishedAt": "2026-12-11",
-          "url": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review"
-        }
-      ],
-      "editorialWeight": 4,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
       "artist": "Tom Mudd",
       "album": "Cord Collisions",
       "artistKey": "tom mudd",
@@ -13542,6 +13549,24 @@
       "mentionCount": 1
     },
     {
+      "artist": "D’Angelo & Slingbaum",
+      "album": "Kamikazi",
+      "artistKey": "dangelo and slingbaum",
+      "albumKey": "kamikazi",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2027-01-02",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Bloc Party",
       "album": "Coming On Strong",
       "artistKey": "bloc party",
@@ -13560,10 +13585,64 @@
       "mentionCount": 1
     },
     {
+      "artist": "Curtis Harding",
+      "album": "Face Your Fear",
+      "artistKey": "curtis harding",
+      "albumKey": "face your fear",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2027-01-01",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Depeche Mode & Chris Avantgarde",
+      "album": "Before We Drown (Chris Avantgarde extended remix)",
+      "artistKey": "depeche mode and chris avantgarde",
+      "albumKey": "before we drown chris avantgarde extended remix",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2027-01-01",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
       "artist": "Everything But the Girl",
       "album": "Blue Reservoir",
       "artistKey": "everything but the girl",
       "albumKey": "blue reservoir",
+      "sources": [
+        {
+          "sourceId": "kexp-song-of-the-day",
+          "sourceLabel": "KEXP Song of the Day",
+          "weight": 3,
+          "publishedAt": "2027-01-01",
+          "url": "https://www.kexp.org/playlist/"
+        }
+      ],
+      "editorialWeight": 3,
+      "multiSourceBonus": 0,
+      "mentionCount": 1
+    },
+    {
+      "artist": "Nouvelle Vague",
+      "album": "A Date with Depeche Mode",
+      "artistKey": "nouvelle vague",
+      "albumKey": "a date with depeche mode",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -13654,24 +13733,6 @@
       "album": "Gentlewoman",
       "artistKey": "cleo sol",
       "albumKey": "gentlewoman",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-31",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "D’Angelo & Slingbaum",
-      "album": "Kamikazi",
-      "artistKey": "dangelo and slingbaum",
-      "albumKey": "kamikazi",
       "sources": [
         {
           "sourceId": "kexp-song-of-the-day",
@@ -14578,60 +14639,6 @@
           "sourceLabel": "KEXP Song of the Day",
           "weight": 3,
           "publishedAt": "2026-12-24",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Brendon B",
-      "album": "My  Roommates are playing d&d (demo)",
-      "artistKey": "brendon b",
-      "albumKey": "my roommates are playing d and d demo",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-23",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "fanclubwallet",
-      "album": "Cotton Mouth",
-      "artistKey": "fanclubwallet",
-      "albumKey": "cotton mouth",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-23",
-          "url": "https://www.kexp.org/playlist/"
-        }
-      ],
-      "editorialWeight": 3,
-      "multiSourceBonus": 0,
-      "mentionCount": 1
-    },
-    {
-      "artist": "Imperial Teen",
-      "album": "All Over You",
-      "artistKey": "imperial teen",
-      "albumKey": "all over you",
-      "sources": [
-        {
-          "sourceId": "kexp-song-of-the-day",
-          "sourceLabel": "KEXP Song of the Day",
-          "weight": 3,
-          "publishedAt": "2026-12-23",
           "url": "https://www.kexp.org/playlist/"
         }
       ],
